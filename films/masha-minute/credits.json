@@ -1,0 +1,118 @@
+{
+  "assets/brand.png": {
+    "title": "Masha launcher icon",
+    "source": "masha/assets/icon.png",
+    "licence": "Product artwork supplied for the film"
+  },
+  "assets/chime.wav": {
+    "title": "Masha rest chime",
+    "source": "masha/modules/rest-chime/android/src/main/res/raw/rest_chime.wav",
+    "licence": "Product sound supplied for the film"
+  },
+  "interface": {
+    "source": "Masha React Native screen and component source supplied for this film. Staged renders with fictional inputs.",
+    "views": [
+      "src/app/(tabs)/index.tsx",
+      "src/app/(tabs)/water.tsx",
+      "src/app/(tabs)/progress.tsx",
+      "src/app/workout.tsx",
+      "src/app/timer.tsx",
+      "src/app/complete.tsx",
+      "src/components/ui.tsx",
+      "src/components/Glyphs.tsx",
+      "src/components/SetRow.tsx",
+      "src/components/ShiftWeekSheet.tsx",
+      "src/components/SwipeButton.tsx"
+    ],
+    "icons": [
+      "Feather, Cole Bemis, MIT",
+      "Ionicons, Ionic, MIT"
+    ],
+    "licence": "Supplied product. No independent release clearance for brand assets."
+  },
+  "assets/manrope.ttf": {
+    "title": "Manrope ExtraBold",
+    "by": "The Manrope Project Authors",
+    "source": "@expo-google-fonts/manrope in Masha. The UI also uses the Regular, Medium, SemiBold and Bold faces.",
+    "licence": "SIL OFL 1.1, assets/manrope.OFL.txt"
+  },
+  "type": [
+    {
+      "title": "Anybody",
+      "by": "Tyler Finck",
+      "licence": "SIL OFL 1.1",
+      "source": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/anybody/Anybody[wdth,wght].ttf"
+    },
+    {
+      "title": "Brygada 1918 Italic",
+      "by": "Capitalics, Mateusz Machalski, Borys Kosmynka, Ania Wieluńska, Przemysław Hoffer",
+      "licence": "SIL OFL 1.1",
+      "source": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/brygada1918/Brygada1918-Italic[wght].ttf"
+    }
+  ],
+  "audio/music.wav": {
+    "title": "A day late",
+    "source": "Original instrumental generated locally with Stable Audio 3 Medium Q8_0 using sound.json and seed 61837",
+    "licence": "Stability AI Community License for the model. Check the project licence terms before commercial use."
+  },
+  "effects": {
+    "title": "SFX Kit",
+    "by": "Wyzowl",
+    "licence": "CC0-1.0",
+    "source": "https://github.com/wyzowl/sfx-kit/tree/92780e7ab0cdfb557497a988089c47f46e8c7412",
+    "sounds": [
+      "whoosh-fast-medium",
+      "whoosh-fast-soft",
+      "whoosh-medium-hard",
+      "whoosh-medium-medium",
+      "swish-medium",
+      "swish-soft",
+      "zip-in-medium",
+      "zip-in-soft",
+      "swipe-fast-firm",
+      "swipe-medium-firm",
+      "swipe-medium-soft",
+      "swipe-slow-firm",
+      "move-spin",
+      "move-zoom-in",
+      "impact-deep-firm",
+      "impact-heavy-firm",
+      "impact-heavy-soft",
+      "impact-light-firm",
+      "impact-medium-hard",
+      "pop-large-bubble",
+      "appear-burst",
+      "appear-flip-quick",
+      "transform-grow",
+      "click-button-firm",
+      "click-clip-firm",
+      "click-clip-medium",
+      "click-clip-soft",
+      "click-latch-firm",
+      "click-snap-soft",
+      "click-tap-firm",
+      "click-tap-medium",
+      "click-toggle-medium",
+      "click-toggle-on-firm",
+      "click-toggle-soft",
+      "writing-marker-tick",
+      "mechanical-latch-light",
+      "mechanical-lock-light",
+      "mechanical-ratchet-light",
+      "mechanical-slider-light",
+      "foley-card-slide",
+      "foley-card-touch",
+      "foley-paper-slide",
+      "props-drip",
+      "props-splash",
+      "notification-success-pluck",
+      "notification-success-warm",
+      "shimmer-short-soft",
+      "sting-minimal-short",
+      "time-stopwatch",
+      "data-chart-reveal",
+      "data-number-land",
+      "data-tick"
+    ]
+  }
+}

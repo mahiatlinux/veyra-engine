@@ -1,0 +1,7 @@
+Make a one-minute launch for Masha, the Android workout log. A lifter's week has gone off plan. Find a reason to care about today's session, show how the app helps them adjust, and let the work they log change the meaning of the week.
+
+Read ../masha/src. Inspect the workout, ShiftWeekSheet, SetRow and session logic. Keep the dates, history, targets and totals consistent. Invent the lifter's data and protect the user's real records. Put the actual UI at the moments where the viewer needs proof.
+
+Give the week, the exercise and the physical effort different senses of time. Use the phone's real controls to connect them. Let large type do some of the storytelling. Pick the sport imagery, music and camera language yourself.
+
+Read the opening and closing values side by side. Check the arithmetic, the dates and the distinction between rescheduling a workout and completing it. Show exactly what the person earned.

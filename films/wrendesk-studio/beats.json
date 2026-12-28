@@ -1,0 +1,13 @@
+{
+  "beats": [
+    {"name":"Fabric","from":0,"to":1.875,"idea":"The three photographs of a shop pass through the space between two words.","words":"Your site.","focus":["your","site","cloth"],"carries":[]},
+    {"name":"Style","from":1.875,"to":2.8125,"idea":"Trade the fabric sample for the avatar and expose the colour choices.","words":"Your style.","focus":["style","avatar"],"carries":["your"]},
+    {"name":"Sunset","from":2.8125,"to":3.75,"idea":"A site owner changes the helper from Indigo to Sunset.","words":"Sunset","focus":["sunset"],"carries":["avatar","sunset"]},
+    {"name":"Shop","from":3.75,"to":5.625,"idea":"The Sunset circle grows into the chat button on the jacket page.","words":"Storm Shell   Ask AI","focus":["storm","ask"],"carries":["ask"]},
+    {"name":"Ask","from":5.625,"to":7.96875,"idea":"The shopper opens the widget and types.","words":"Is it waterproof?","focus":["question","send"],"carries":["jacket","ask"]},
+    {"name":"Weather","from":7.96875,"to":9.375,"idea":"Follow the question to the summit.","words":"Is it waterproof?","focus":["question"],"carries":["question"]},
+    {"name":"Reply","from":9.375,"to":11.71875,"idea":"The helper replies over the seam itself.","words":"Yes. Every seam is sealed.","focus":["yes","reply"],"carries":["question"]},
+    {"name":"Answers","from":11.71875,"to":13.125,"idea":"Pull back through the seam in the lettering, then part the words for the bird.","words":"Your answers.","focus":["answers"],"carries":["detail"]},
+    {"name":"Signature","from":13.125,"to":15,"idea":"Identify the website helper.","words":"wrendesk   AI support for your site","focus":["brand"],"carries":["bird"],"hold":true}
+  ]
+}

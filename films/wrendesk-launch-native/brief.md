@@ -1,0 +1,1 @@
+Launch wrendesk in a minute at 60 fps. Get from an after-hours visitor to an answer they can use. Show what the shop owner can control. Make the ride quick, continuous and tactile in wide, tall and square. Use the app offline with fictional content, live type, original instrumental music and sound design.

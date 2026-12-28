@@ -1,0 +1,15 @@
+[
+  {"name":"Needle drop","from":0,"to":0.9375,"idea":"Read the imprint as the light catches the grooves.","words":"agentica / PERSONAL AGENT","focus":["imprint","ring"],"carries":[]},
+  {"name":"The brief","from":0.9375,"to":2.34375,"idea":"A white composer opens over the spinning record.","words":"Cover art for Orbit","focus":["title"],"carries":["record"]},
+  {"name":"Send","from":2.34375,"to":3.28125,"idea":"Ride the up arrow from contact to the message.","words":"Cover art for Orbit","focus":["send","sent"],"carries":["dock","arrow"]},
+  {"name":"Picked up","from":3.28125,"to":4.6875,"idea":"Get a receipt and a reply. The job is running.","words":"Delivered / Read 9:41 PM / On it. / agentica / Working","focus":["read","reply","working"],"carries":["sent","dock"]},
+  {"name":"An afterthought","from":4.6875,"to":5.625,"idea":"Give the interruption the whole frame.","words":"One more thing.","focus":["one","thing"],"carries":["working"]},
+  {"name":"A second send","from":5.625,"to":7.03125,"idea":"Change the brief while the same job is running.","words":"Working / Make it blue.","focus":["request","blue"],"carries":["working","thing"]},
+  {"name":"Confirmation","from":7.03125,"to":7.96875,"idea":"Acknowledge the change in the thread.","words":"Read 9:41 PM / Blue it is.","focus":["yes"],"carries":["blue"]},
+  {"name":"First light","from":7.96875,"to":9.375,"idea":"The new color fills the frame. Pull out of the print.","words":"Orbit","focus":["sleeve","orbit"],"carries":["yes"]},
+  {"name":"Side A","from":9.375,"to":10.3125,"idea":"Take the record out of its new jacket.","words":"Orbit / agentica","focus":["orbit","imprint"],"carries":["sleeve","record"]},
+  {"name":"In the thread","from":10.3125,"to":11.25,"idea":"Fold the sleeve into an image message. Follow the react button.","words":"Blue it is.","focus":["actions","active"],"carries":["sleeve","orbit"]},
+  {"name":"The heart","from":11.25,"to":12.1875,"idea":"Choose the heart and pin it on the print.","words":"","focus":["picker","heart","badge"],"carries":["sleeve","active"]},
+  {"name":"Three records","from":12.1875,"to":13.125,"idea":"Draw the record back out and fan into three.","words":"agentica","focus":["record"],"carries":["sleeve","badge"]},
+  {"name":"The imprint","from":13.125,"to":15,"idea":"Set the records into the three dots of the app mark.","words":"agentica / Your personal agent","focus":["name","mark"],"carries":["record","mark"],"hold":true}
+]

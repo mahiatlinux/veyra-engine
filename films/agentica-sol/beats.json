@@ -1,0 +1,114 @@
+{
+ "beats": [
+  {
+   "name": "On the label",
+   "from": 0,
+   "to": 1.875,
+   "idea": "A rotating label promises a conversation. Its spindle becomes the O of Orbit.",
+   "words": "Text your agent.",
+   "focus": [
+    "agent",
+    "record"
+   ],
+   "carries": []
+  },
+  {
+   "name": "Request",
+   "from": 1.875,
+   "to": 3.75,
+   "idea": "Back out of the title to reveal the composer. Go close for the press.",
+   "words": "Make album art for Orbit",
+   "focus": [
+    "composer",
+    "send"
+   ],
+   "carries": []
+  },
+  {
+   "name": "First thought",
+   "from": 3.75,
+   "to": 5.625,
+   "idea": "Follow the message up to the receipt. Start in the blue of the thread.",
+   "words": "Make album art for Orbit / Read 5:12 PM / I’ll use blue.",
+   "focus": [
+    "request",
+    "idea"
+   ],
+   "carries": []
+  },
+  {
+   "name": "Change of mind",
+   "from": 5.625,
+   "to": 7.03125,
+   "idea": "While agentica works the user changes the brief.",
+   "words": "agentica / Working / Make it orange.",
+   "focus": [
+    "work",
+    "orange"
+   ],
+   "carries": []
+  },
+  {
+   "name": "Ink",
+   "from": 7.03125,
+   "to": 7.96875,
+   "idea": "The correction takes over the colour of the entire picture.",
+   "words": "orange.",
+   "focus": [
+    "color"
+   ],
+   "carries": []
+  },
+  {
+   "name": "Cover",
+   "to": 9.375,
+   "idea": "Land in the reply. Open the returned image.",
+   "words": "Make it orange. / Read 5:12 PM / Orbit",
+   "focus": [
+    "cover",
+    "open"
+   ],
+   "carries": [],
+   "from": 7.96875
+  },
+  {
+   "name": "Orbit",
+   "from": 9.375,
+   "to": 12.1875,
+   "idea": "Get close to the surface of the print. Open out to a sleeve and a turning record.",
+   "words": "Orbit",
+   "focus": [
+    "art",
+    "disc"
+   ],
+   "carries": []
+  },
+  {
+   "name": "Three",
+   "from": 12.1875,
+   "to": 13.125,
+   "idea": "Repeat the disc on the rhythm of the three dots.",
+   "words": "",
+   "focus": [
+    "dot1",
+    "logo"
+   ],
+   "carries": []
+  },
+  {
+   "name": "agentica",
+   "from": 13.125,
+   "to": 15,
+   "idea": "The dots fit the mark. Set the name.",
+   "words": "agentica / Your personal agent.",
+   "focus": [
+    "brand",
+    "logo"
+   ],
+   "carries": [
+    "logo"
+   ],
+   "hold": true
+  }
+ ]
+}

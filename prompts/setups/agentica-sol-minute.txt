@@ -1,0 +1,7 @@
+Launch agentica in 60 seconds. What could a person start with one ordinary text, refine while it is happening and want again tomorrow? Give the audience a visible result that gets more interesting as the person asks for more. You choose the job and how it unfolds.
+
+Ground the interaction in ../product. Inspect the agent behavior behind the UI, especially any memory, tool use or scheduling you choose to show. Capture real frontend states offline with fictional messages and outputs. Keep the real agent stopped. Make any required permission visible.
+
+Build a visual idea that can survive a minute of change. Let something from the work suggest the colour, materials or timing of the world around the app. Change scale, emphasis and the way words move as the work develops. A return to a familiar image should let us notice something new.
+
+Watch the final result beside the initial request. Can we see the person's choices in it? Make the largest change readable on a phone and let the music make its arrival count.

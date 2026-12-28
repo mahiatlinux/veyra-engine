@@ -1,0 +1,265 @@
+{
+  "beats": [
+    {
+      "name": "Yesterday",
+      "from": 0,
+      "to": 3.75,
+      "idea": "A missed Friday breaks the run of checks.",
+      "words": "Missed leg day?",
+      "focus": [
+        "missed",
+        "legday",
+        "fri"
+      ],
+      "carries": []
+    },
+    {
+      "name": "Launch",
+      "from": 3.75,
+      "to": 7.5,
+      "idea": "The date turns into the launcher icon.",
+      "words": "Meet Masha. Your workout log for Android.",
+      "focus": [
+        "tile",
+        "masha"
+      ],
+      "carries": []
+    },
+    {
+      "name": "Plan",
+      "from": 7.5,
+      "to": 9.375,
+      "idea": "The split opens like a fan. Legs was on Friday.",
+      "words": "Push / Pull / Legs",
+      "focus": [
+        "before2"
+      ],
+      "carries": [
+        "tile"
+      ]
+    },
+    {
+      "name": "Choose",
+      "from": 9.375,
+      "to": 12.1875,
+      "idea": "Choose Legs in the Shift week sheet.",
+      "words": "Pick today’s workout. The rest of the week moves with it.",
+      "focus": [
+        "picker"
+      ],
+      "carries": [
+        "before2"
+      ]
+    },
+    {
+      "name": "Saturday",
+      "from": 12.1875,
+      "to": 15,
+      "idea": "The three days move one day later. Legs turns blue.",
+      "words": "Saturday it is.",
+      "focus": [
+        "after2",
+        "today"
+      ],
+      "carries": [
+        "picker"
+      ]
+    },
+    {
+      "name": "Memory",
+      "from": 15,
+      "to": 18.75,
+      "idea": "Put the previous weight beside the new one.",
+      "words": "Last time. 60 kg. This time. 62.5 kg.",
+      "focus": [
+        "then",
+        "weight",
+        "now"
+      ],
+      "carries": []
+    },
+    {
+      "name": "Targets",
+      "from": 18.75,
+      "to": 21.5625,
+      "idea": "Resolve the change into the suggested targets.",
+      "words": "Today’s targets",
+      "focus": [
+        "targets"
+      ],
+      "carries": [
+        "weight"
+      ]
+    },
+    {
+      "name": "Slide",
+      "from": 21.5625,
+      "to": 24.375,
+      "idea": "Move back up to the start control. Pull it all the way.",
+      "words": "Slide to start",
+      "focus": [
+        "start",
+        "thumb"
+      ],
+      "carries": [
+        "hero"
+      ]
+    },
+    {
+      "name": "Record",
+      "from": 24.375,
+      "to": 28.125,
+      "idea": "The table already has the target. One tap earns a PR.",
+      "words": "Front Squat",
+      "focus": [
+        "lift0",
+        "set0"
+      ],
+      "carries": [
+        "thumb"
+      ]
+    },
+    {
+      "name": "Rest",
+      "from": 28.125,
+      "to": 30,
+      "idea": "The tick expands into two minutes of rest.",
+      "words": "of 2:00",
+      "focus": [
+        "clock"
+      ],
+      "carries": [
+        "set0"
+      ]
+    },
+    {
+      "name": "Break",
+      "from": 30,
+      "to": 32.8125,
+      "idea": "A wave carries the type up with it.",
+      "words": "Water break.",
+      "focus": [
+        "water",
+        "break"
+      ],
+      "carries": []
+    },
+    {
+      "name": "Drink",
+      "from": 32.8125,
+      "to": 35.625,
+      "idea": "Add 500 ml to the daily count.",
+      "words": "1,500 ml of 2,500 ml",
+      "focus": [
+        "add",
+        "drank"
+      ],
+      "carries": [
+        "tank"
+      ]
+    },
+    {
+      "name": "Bell",
+      "from": 35.625,
+      "to": 37.5,
+      "idea": "The last two seconds before the chime.",
+      "words": "Rest over",
+      "focus": [
+        "alarm"
+      ],
+      "carries": [
+        "tank"
+      ]
+    },
+    {
+      "name": "Working sets",
+      "from": 37.5,
+      "to": 43.125,
+      "idea": "Count eight more sets as the rests disappear.",
+      "words": "Front Squat, Leg Press, Leg Curl. 9/9 sets.",
+      "focus": [
+        "count",
+        "lift0",
+        "lift1",
+        "lift2"
+      ],
+      "carries": []
+    },
+    {
+      "name": "Save",
+      "from": 43.125,
+      "to": 45,
+      "idea": "Follow the last set into the summary and confirm.",
+      "words": "Finish workout",
+      "focus": [
+        "save"
+      ],
+      "carries": [
+        "lift2"
+      ]
+    },
+    {
+      "name": "Fire",
+      "from": 45,
+      "to": 48.75,
+      "idea": "A check becomes a flame. The streak is safe.",
+      "words": "8-week streak",
+      "focus": [
+        "fire",
+        "streak"
+      ],
+      "carries": [
+        "save"
+      ]
+    },
+    {
+      "name": "Logbook",
+      "from": 48.75,
+      "to": 52.5,
+      "idea": "One personal record fits into sixteen weeks of training.",
+      "words": "Heaviest weight. Consistency.",
+      "focus": [
+        "record",
+        "heat"
+      ],
+      "carries": [
+        "record"
+      ]
+    },
+    {
+      "name": "The same week",
+      "from": 52.5,
+      "to": 56.25,
+      "idea": "Friday is still red. Saturday completes the week.",
+      "words": "Missed a day. Kept the streak.",
+      "focus": [
+        "day",
+        "kept",
+        "sat"
+      ],
+      "carries": []
+    },
+    {
+      "name": "Sign off",
+      "from": 56.25,
+      "to": 60,
+      "idea": "Saturday rolls into the tile.",
+      "words": "Masha. Your workout log for Android.",
+      "focus": [
+        "tile",
+        "masha"
+      ],
+      "carries": [
+        "sat"
+      ],
+      "hold": true
+    }
+  ],
+  "cuts": [
+    3.75,
+    15,
+    30,
+    37.5,
+    52.5
+  ]
+}

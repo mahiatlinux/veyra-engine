@@ -1,0 +1,7 @@
+Make a 60 second launch for agentica. Sell the extent of what a person can get done from a conversation. Find work worth doing on screen. Give the viewer a reason to care about the result, then show how far they can take it. Pick the situation and how many threads it needs.
+
+Read ../product. Check the frontend and the underlying agent before deciding which capabilities to show. Inspect the composer, active contact, message states, cards and viewer. Capture the real components offline or rebuild individual controls at the scale of the shot. Use fictional work, people and replies. Leave the agent, accounts and connected services idle.
+
+Push launch-hype hard. Let the product and the work it produces trade the foreground. Words outside the interface can steer attention, interrupt an action or reveal what just changed. Take big swings with space, timing and letterforms. Keep fine controls precise. Make the musical accents count for something the viewer can name. You own the premise, casting, palette, typography, edits and sound.
+
+Watch the middle at speed. How much time do we spend watching someone type, send and wait? Where could the next result already be arriving? Keep a pause when it makes the next decision matter. Finish with evidence of what the person got done.

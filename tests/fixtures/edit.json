@@ -1,0 +1,275 @@
+{
+  "header": {
+    "title": "Tempo",
+    "duration": 12,
+    "fps": 60,
+    "seed": "c46ac1cf-4123-45bf-b336-ed0d14c95fb5",
+    "character": {
+      "arrive": 0.345,
+      "bounce": 0.12,
+      "front": 0.66,
+      "irregular": 0.26,
+      "mass": 0.26,
+      "phase": 0.63,
+      "ambient": 0.48
+    },
+    "mode": "continuous",
+    "ground": "#fbfbfd",
+    "grid": "grid.json",
+    "density": 5,
+    "fonts": {
+      "display": "radiocanadabig",
+      "ui": "mozillatext",
+      "mono": "martianmono"
+    },
+    "beats": [
+      {
+        "name": "phrase 1",
+        "from": 0,
+        "to": 1.8166666666666667,
+        "idea": "One messy meeting.",
+        "words": "One messy meeting.",
+        "focus": [
+          "line0"
+        ],
+        "carries": [
+          "glass0"
+        ],
+        "hold": false
+      },
+      {
+        "name": "phrase 2",
+        "from": 1.8166666666666667,
+        "to": 4.1,
+        "idea": "Record a note.",
+        "words": "Record a note.",
+        "focus": [
+          "line1"
+        ],
+        "carries": [
+          "glass0"
+        ],
+        "hold": false
+      },
+      {
+        "name": "phrase 3",
+        "from": 4.1,
+        "to": 6.366666666666666,
+        "idea": "Pull out tasks.",
+        "words": "Pull out tasks.",
+        "focus": [
+          "line2"
+        ],
+        "carries": [
+          "glass0"
+        ],
+        "hold": false
+      },
+      {
+        "name": "phrase 4",
+        "from": 6.366666666666666,
+        "to": 8.633333333333333,
+        "idea": "Pick a date.",
+        "words": "Pick a date.",
+        "focus": [
+          "line3"
+        ],
+        "carries": [
+          "glass0"
+        ],
+        "hold": false
+      },
+      {
+        "name": "phrase 5",
+        "from": 8.633333333333333,
+        "to": 10,
+        "idea": "Done.",
+        "words": "Done.",
+        "focus": [
+          "line4"
+        ],
+        "carries": [
+          "glass0"
+        ],
+        "hold": false
+      },
+      {
+        "name": "name",
+        "from": 10,
+        "to": 12,
+        "idea": "Tempo",
+        "words": "Tempo",
+        "focus": [
+          "line5"
+        ],
+        "carries": [
+          "glass0"
+        ],
+        "hold": true
+      }
+    ],
+    "pieces": [],
+    "takes": []
+  },
+  "motif": "ribbon",
+  "accent": "#00a881",
+  "ink": "#050c09",
+  "paper": "#fffdf9",
+  "path": [
+    0.3839724354387525,
+    0,
+    -1.361356816555577,
+    0.13962634015954636,
+    1.5707963267948966,
+    0
+  ],
+  "fingerprint": "ribbon/radiocanadabig/voice/fan.22.0/stretch.0.0/rise.-78.0/roll.8.0/fall.90.0",
+  "cues": [
+    {
+      "t": 0,
+      "gain": -5,
+      "sound": "swipe-fast-soft"
+    },
+    {
+      "t": 1.8166666666666667,
+      "gain": -5,
+      "sound": "swish-soft"
+    },
+    {
+      "t": 4.1,
+      "gain": -5,
+      "sound": "swipe-fast-soft"
+    },
+    {
+      "t": 6.366666666666666,
+      "gain": -5,
+      "sound": "swish-soft"
+    },
+    {
+      "t": 8.633333333333333,
+      "gain": -5,
+      "sound": "swipe-fast-soft"
+    },
+    {
+      "t": 10,
+      "gain": -3,
+      "sound": "sting-airy-short"
+    }
+  ],
+  "effects": {
+    "moves": [
+      {
+        "target": "camera",
+        "at": 1.7752666666666665,
+        "span": 0.31395,
+        "by": {
+          "shutter": 0.26239999999999997,
+          "zoom": 0.04352,
+          "rz": 0.5156227688827453
+        }
+      },
+      {
+        "target": "station0",
+        "at": 1.7752666666666665,
+        "span": 0.226044,
+        "by": {
+          "blur": 6.4
+        }
+      },
+      {
+        "target": "camera",
+        "at": 6.325266666666666,
+        "span": 0.31395,
+        "by": {
+          "shutter": 0.1722,
+          "zoom": 0.028560000000000002,
+          "rz": -0.42973178327507944
+        }
+      },
+      {
+        "target": "station2",
+        "at": 6.325266666666666,
+        "span": 0.226044,
+        "by": {
+          "blur": 4.2
+        }
+      },
+      {
+        "target": "camera",
+        "at": 8.591933333333333,
+        "span": 0.31395,
+        "by": {
+          "shutter": 0.1066,
+          "zoom": 0.01768,
+          "rz": 0.27991940585723846
+        }
+      },
+      {
+        "target": "station3",
+        "at": 8.591933333333333,
+        "span": 0.226044,
+        "by": {
+          "blur": 2.6
+        }
+      },
+      {
+        "target": "camera",
+        "at": 9.9586,
+        "span": 0.31395,
+        "by": {
+          "shutter": 0.3198,
+          "zoom": 0.053040000000000004,
+          "rz": -0.8736000000000002
+        }
+      },
+      {
+        "target": "station4",
+        "at": 9.9586,
+        "span": 0.226044,
+        "by": {
+          "blur": 7.800000000000001
+        }
+      }
+    ],
+    "marks": [
+      {
+        "beat": 4,
+        "word": 0,
+        "bend": 0.05,
+        "width": 0.045,
+        "color": "#00a881",
+        "draw": 9.074933333333332,
+        "erase": 9.579333333333334,
+        "time": 0.30066666666666675
+      }
+    ],
+    "glass": {
+      "profile": 3.0802175496704876,
+      "depth": 0.72,
+      "refraction": 0.7,
+      "softness": 0.84,
+      "tint": "#d2fdeb",
+      "scale": 1
+    },
+    "entrances": [
+      "fan",
+      "stretch",
+      "rise",
+      "roll",
+      "fall",
+      "rise"
+    ]
+  },
+  "sources": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "demo": "voice",
+  "weight": 780,
+  "media": [],
+  "logo": null
+}

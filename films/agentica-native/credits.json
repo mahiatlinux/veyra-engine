@@ -1,0 +1,46 @@
+{
+  "assets/*.png": {
+    "title": "agentica light theme, interface elements",
+    "by": "agentica",
+    "source": "Supplied product/frontend/src/components/{Composer,ContactPill,Thread,Message,Icons}.tsx and src/app.css",
+    "method": "React components rendered with fictional props in an isolated Chromium page. Transparent crops at 8x or 20x. Layout, typing and movement composed for the film."
+  },
+  "film.ts": {
+    "title": "agentica, Side A",
+    "original": "Orbit jacket, lunar landscape, vinyl, label, motion, text and fictional thread",
+    "mark": "Shape and colors from product/frontend/public/favicon.svg",
+    "pointer": "engine/pointer.ts"
+  },
+  "fonts": {
+    "licence": "SIL Open Font License 1.1",
+    "Mona Sans": "The Mona Sans Project Authors. assets/fonts/monasans.OFL.txt",
+    "Playfair Italic": "The Playfair Project Authors. assets/fonts/playfair-italic.OFL.txt",
+    "displaySource": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl",
+    "Inter Variable": "The Inter Project Authors. Supplied frontend package @fontsource-variable/inter",
+    "Noto Color Emoji": "Google. System font used for the React controls. https://github.com/googlefonts/noto-emoji"
+  },
+  "audio/music.wav": {
+    "title": "Side A, original instrumental",
+    "method": "Local ./film music, Stable Audio 3 Medium Q8, seed 70134. Prompt in sound.json. Eight bars at 128 bpm.",
+    "modelLicence": "Stability AI Community License",
+    "model": "https://huggingface.co/audio-cpp/audio.cpp-gguf/tree/d10b30545a7488e023baf7e34833c26a431734d7/Stable-Audio-3-Medium-GGUF"
+  },
+  "assets/*.wav": {
+    "title": "Key, space and return",
+    "method": "Original switch sounds made from filtered noise, short impacts and damped resonances for this film."
+  },
+  "soundEffects": {
+    "title": "SFX Kit",
+    "by": "Wyzowl",
+    "page": "https://github.com/wyzowl/sfx-kit/tree/92780e7ab0cdfb557497a988089c47f46e8c7412",
+    "licence": "CC0-1.0",
+    "sounds": [
+      "click-clip-soft", "click-hover-soft", "click-mouse-firm", "click-mouse-medium",
+      "foley-card-slide", "foley-card-touch", "foley-paper-slide", "impact-deep-soft",
+      "impact-light-soft", "mechanical-slider-light", "notification-message-in-soft",
+      "notification-message-out-soft", "pop-small-in", "reverse-whoosh-medium-soft",
+      "swipe-fast-soft", "swipe-medium-soft", "swish-medium", "swish-soft",
+      "whoosh-fast-soft", "zip-out-soft"
+    ]
+  }
+}

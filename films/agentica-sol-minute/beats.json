@@ -1,0 +1,224 @@
+{
+  "beats": [
+    {
+      "name": "Question",
+      "from": 0,
+      "to": 3.5,
+      "idea": "The three typing dots turn into a verb and its punctuation.",
+      "words": "What if you could text your computer?",
+      "focus": [
+        "text"
+      ],
+      "carries": []
+    },
+    {
+      "name": "Contact",
+      "from": 3.5,
+      "to": 6.35,
+      "idea": "The brand mark breaks apart to reveal the actual name pill.",
+      "words": "agentica. Your personal AI agent.",
+      "focus": [
+        "brand"
+      ],
+      "carries": [
+        "mark"
+      ]
+    },
+    {
+      "name": "Request",
+      "from": 6.35,
+      "to": 10,
+      "idea": "The chat box rises beneath the words. Pan with the first sentence to Send.",
+      "words": "Code me a flower.",
+      "focus": [
+        "draw"
+      ],
+      "carries": [
+        "agent"
+      ]
+    },
+    {
+      "name": "Read",
+      "from": 10,
+      "to": 12,
+      "idea": "Rack back through the receipt to the activity under the name.",
+      "words": "Working. write file · flower.js",
+      "focus": [
+        "code"
+      ],
+      "carries": [
+        "working"
+      ]
+    },
+    {
+      "name": "At home",
+      "from": 12,
+      "to": 15,
+      "idea": "The file underneath the name opens a petal function into fourteen traced petals.",
+      "words": "Runs on your computer.",
+      "focus": [
+        "local"
+      ],
+      "carries": [
+        "code"
+      ]
+    },
+    {
+      "name": "Revisions",
+      "from": 15,
+      "to": 18.833,
+      "idea": "Interrupt the work and change the count.",
+      "words": "Make that a hundred. A hundred it is.",
+      "focus": [
+        "more"
+      ],
+      "carries": []
+    },
+    {
+      "name": "Familiar",
+      "from": 18.833,
+      "to": 21.92,
+      "idea": "A second revision goes back to a detail in Memory.",
+      "words": "In my usual color. My favorite color is blue.",
+      "focus": [
+        "settings"
+      ],
+      "carries": [
+        "interruptFirst"
+      ]
+    },
+    {
+      "name": "Ink",
+      "from": 21.92,
+      "to": 24,
+      "idea": "A short reply bleeds to every corner.",
+      "words": "Your favorite blue.",
+      "focus": [
+        "answer"
+      ],
+      "carries": []
+    },
+    {
+      "name": "Bloom",
+      "from": 24,
+      "to": 27,
+      "idea": "Code opens one petal at a time. Inspect the fine lines.",
+      "words": "",
+      "focus": [
+        "specimen"
+      ],
+      "carries": [
+        "indigo"
+      ]
+    },
+    {
+      "name": "Count",
+      "from": 27,
+      "to": 30.8,
+      "idea": "Back away until the whole hundred can fit.",
+      "words": "100",
+      "focus": [
+        "field"
+      ],
+      "carries": [
+        "specimen"
+      ]
+    },
+    {
+      "name": "Another ask",
+      "from": 30.8,
+      "to": 34.5,
+      "idea": "Follow the chat image up out of the way to ask for a recurring job.",
+      "words": "Send me one every morning.",
+      "focus": [
+        "daily"
+      ],
+      "carries": [
+        "output"
+      ]
+    },
+    {
+      "name": "Choice",
+      "from": 34.5,
+      "to": 39,
+      "idea": "Move along the approval card to a single press.",
+      "words": "You decide. Schedule. Allow.",
+      "focus": [
+        "question"
+      ],
+      "carries": [
+        "repeat"
+      ]
+    },
+    {
+      "name": "Schedule",
+      "from": 39,
+      "to": 42,
+      "idea": "The new job appears beneath the name.",
+      "words": "Every morning at seven.",
+      "focus": [
+        "panel"
+      ],
+      "carries": [
+        "booked"
+      ]
+    },
+    {
+      "name": "Time",
+      "from": 42,
+      "to": 46.5,
+      "idea": "Move through the clock face from late night to morning.",
+      "words": "One chat. On your computer. On your phone.",
+      "focus": [
+        "desktop"
+      ],
+      "carries": []
+    },
+    {
+      "name": "Sunrise",
+      "from": 46.5,
+      "to": 51,
+      "idea": "The dark chat lights up at 7 AM with the first delivery.",
+      "words": "Morning!",
+      "focus": [
+        "morning"
+      ],
+      "carries": [
+        "digits"
+      ]
+    },
+    {
+      "name": "Garden",
+      "from": 51,
+      "to": 56,
+      "idea": "The flower grows through the photograph edge into the opening words.",
+      "words": "Text your computer.",
+      "focus": [
+        "garden"
+      ],
+      "carries": [
+        "morning"
+      ]
+    },
+    {
+      "name": "Signature",
+      "from": 56,
+      "to": 60,
+      "idea": "Three blooms become the three dots of the supplied icon.",
+      "words": "agentica. Your personal AI agent.",
+      "focus": [
+        "signature"
+      ],
+      "carries": [
+        "garden"
+      ],
+      "hold": true
+    }
+  ],
+  "cuts": [
+    15,
+    29.667,
+    42,
+    44.28333333333333
+  ]
+}

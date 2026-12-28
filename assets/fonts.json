@@ -1,0 +1,1703 @@
+{
+ "source": "https://raw.githubusercontent.com/google/fonts",
+ "commit": "97b86ff6f36da243cc5de16185f9e82eebec2970",
+ "fonts": [
+  {
+   "id": "googlesansflex",
+   "family": "Google Sans Flex",
+   "designer": "Google",
+   "license": "OFL",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "mood": "friendly, premium, wide range of widths, can go round",
+   "axes": {
+    "ROND": [
+     0.0,
+     100.0
+    ],
+    "opsz": [
+     1.0,
+     144.0
+    ],
+    "slnt": [
+     -10.0,
+     0.0
+    ],
+    "wdth": [
+     25.0,
+     151.0
+    ],
+    "wght": [
+     1.0,
+     1000.0
+    ]
+   },
+   "file": "ofl/googlesansflex/GoogleSansFlex[ROND,opsz,slnt,wdth,wght].ttf"
+  },
+  {
+   "id": "tiktoksans",
+   "family": "TikTok Sans",
+   "designer": "Grilli Type, Contrast Foundry, Type Network",
+   "license": "OFL",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "mood": "punchy, social, young",
+   "axes": {
+    "opsz": [
+     12.0,
+     36.0
+    ],
+    "slnt": [
+     -6.0,
+     0.0
+    ],
+    "wdth": [
+     75.0,
+     150.0
+    ],
+    "wght": [
+     300.0,
+     900.0
+    ]
+   },
+   "file": "ofl/tiktoksans/TikTokSans[opsz,slnt,wdth,wght].ttf"
+  },
+  {
+   "id": "bricolagegrotesque",
+   "family": "Bricolage Grotesque",
+   "designer": "Mathieu Triay",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "quirky, editorial, ink traps",
+   "axes": {
+    "opsz": [
+     12.0,
+     96.0
+    ],
+    "wdth": [
+     75.0,
+     100.0
+    ],
+    "wght": [
+     200.0,
+     800.0
+    ]
+   },
+   "file": "ofl/bricolagegrotesque/BricolageGrotesque[opsz,wdth,wght].ttf"
+  },
+  {
+   "id": "funneldisplay",
+   "family": "Funnel Display",
+   "designer": "NORD ID, Kristian M\u00f6ller",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "nordic, calm, slightly odd joins",
+   "axes": {
+    "wght": [
+     300.0,
+     800.0
+    ]
+   },
+   "file": "ofl/funneldisplay/FunnelDisplay[wght].ttf"
+  },
+  {
+   "id": "hostgrotesk",
+   "family": "Host Grotesk",
+   "designer": "Element Type, Do\u011fukan Karap\u0131nar, \u0130brahim Ka\u00e7t\u0131o\u011flu",
+   "license": "OFL",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "mood": "clean, warm, business",
+   "axes": {
+    "wght": [
+     300.0,
+     800.0
+    ]
+   },
+   "file": "ofl/hostgrotesk/HostGrotesk[wght].ttf"
+  },
+  {
+   "id": "familjengrotesk",
+   "family": "Familjen Grotesk",
+   "designer": "Familjen STHLM AB",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "swedish agency, odd details, creative tools",
+   "axes": {
+    "wght": [
+     400.0,
+     700.0
+    ]
+   },
+   "file": "ofl/familjengrotesk/FamiljenGrotesk[wght].ttf"
+  },
+  {
+   "id": "mozillaheadline",
+   "family": "Mozilla Headline",
+   "designer": "Studio DRAMA",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "semi-slab, principled, open",
+   "axes": {
+    "wdth": [
+     75.0,
+     125.0
+    ],
+    "wght": [
+     200.0,
+     700.0
+    ]
+   },
+   "file": "ofl/mozillaheadline/MozillaHeadline[wdth,wght].ttf"
+  },
+  {
+   "id": "mozillatext",
+   "family": "Mozilla Text",
+   "designer": "Studio DRAMA",
+   "license": "OFL",
+   "roles": [
+    "text"
+   ],
+   "mood": "plain, open",
+   "axes": {
+    "wght": [
+     200.0,
+     700.0
+    ]
+   },
+   "file": "ofl/mozillatext/MozillaText[wght].ttf"
+  },
+  {
+   "id": "specialgothic",
+   "family": "Special Gothic",
+   "designer": "Alistair McCready",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "gothic, sport, streetwear",
+   "axes": {
+    "wdth": [
+     75.0,
+     125.0
+    ],
+    "wght": [
+     400.0,
+     700.0
+    ]
+   },
+   "file": "ofl/specialgothic/SpecialGothic[wdth,wght].ttf"
+  },
+  {
+   "id": "specialgothicexpandedone",
+   "family": "Special Gothic Expanded One",
+   "designer": "Alistair McCready",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "wide, sport, heavy",
+   "axes": {},
+   "file": "ofl/specialgothicexpandedone/SpecialGothicExpandedOne-Regular.ttf"
+  },
+  {
+   "id": "specialgothiccondensedone",
+   "family": "Special Gothic Condensed One",
+   "designer": "Alistair McCready",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "tall, poster, sport",
+   "axes": {},
+   "file": "ofl/specialgothiccondensedone/SpecialGothicCondensedOne-Regular.ttf"
+  },
+  {
+   "id": "stacksansheadline",
+   "family": "Stack Sans Headline",
+   "designer": "Koto",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "agency, tech brand, tight",
+   "axes": {
+    "wght": [
+     200.0,
+     700.0
+    ]
+   },
+   "file": "ofl/stacksansheadline/StackSansHeadline[wght].ttf"
+  },
+  {
+   "id": "stacksansnotch",
+   "family": "Stack Sans Notch",
+   "designer": "Koto",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "notched cuts, signature, tech",
+   "axes": {
+    "wght": [
+     200.0,
+     700.0
+    ]
+   },
+   "file": "ofl/stacksansnotch/StackSansNotch[wght].ttf"
+  },
+  {
+   "id": "stacksanstext",
+   "family": "Stack Sans Text",
+   "designer": "Koto",
+   "license": "OFL",
+   "roles": [
+    "text"
+   ],
+   "mood": "agency, plain",
+   "axes": {
+    "wght": [
+     200.0,
+     700.0
+    ]
+   },
+   "file": "ofl/stacksanstext/StackSansText[wght].ttf"
+  },
+  {
+   "id": "zalandosans",
+   "family": "Zalando Sans",
+   "designer": "Jakob Ekelund, KH Type, Zalando",
+   "license": "OFL",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "mood": "fashion, commerce",
+   "axes": {
+    "wdth": [
+     75.0,
+     125.0
+    ],
+    "wght": [
+     200.0,
+     900.0
+    ]
+   },
+   "file": "ofl/zalandosans/ZalandoSans[wdth,wght].ttf"
+  },
+  {
+   "id": "zalandosansexpanded",
+   "family": "Zalando Sans Expanded",
+   "designer": "Jakob Ekelund, KH Type, Zalando",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "premium, wide, fashion",
+   "axes": {
+    "wght": [
+     200.0,
+     900.0
+    ]
+   },
+   "file": "ofl/zalandosansexpanded/ZalandoSansExpanded[wght].ttf"
+  },
+  {
+   "id": "geologica",
+   "family": "Geologica",
+   "designer": "Monokrom, Sindre Bremnes, Frode Helland",
+   "license": "OFL",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "mood": "geometric, sharpness axis",
+   "axes": {
+    "CRSV": [
+     0.0,
+     1.0
+    ],
+    "SHRP": [
+     0.0,
+     100.0
+    ],
+    "slnt": [
+     -12.0,
+     0.0
+    ],
+    "wght": [
+     100.0,
+     900.0
+    ]
+   },
+   "file": "ofl/geologica/Geologica[CRSV,SHRP,slnt,wght].ttf"
+  },
+  {
+   "id": "pliant",
+   "family": "Pliant",
+   "designer": "Non Foundry, Jona Saucedo",
+   "license": "OFL",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "mood": "elastic, new grotesk",
+   "axes": {
+    "wdth": [
+     100.0,
+     125.0
+    ],
+    "wght": [
+     100.0,
+     900.0
+    ]
+   },
+   "file": "ofl/pliant/Pliant[wdth,wght].ttf"
+  },
+  {
+   "id": "unbounded",
+   "family": "Unbounded",
+   "designer": "NaN",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "wide, round, gaming",
+   "axes": {
+    "wght": [
+     200.0,
+     900.0
+    ]
+   },
+   "file": "ofl/unbounded/Unbounded[wght].ttf"
+  },
+  {
+   "id": "monasans",
+   "family": "Mona Sans",
+   "designer": "Tobias Bjerrome Ahlin, GitHub, Degarism Studio, Sebastian Carewe",
+   "license": "OFL",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "mood": "developer, brand grade, wide range",
+   "axes": {
+    "wdth": [
+     75.0,
+     125.0
+    ],
+    "wght": [
+     200.0,
+     900.0
+    ]
+   },
+   "file": "ofl/monasans/MonaSans[wdth,wght].ttf"
+  },
+  {
+   "id": "hubotsans",
+   "family": "Hubot Sans",
+   "designer": "Tobias Bjerrome Ahlin, GitHub, Degarism Studio, Sebastian Carewe",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "square, techno, developer",
+   "axes": {
+    "wdth": [
+     75.0,
+     125.0
+    ],
+    "wght": [
+     200.0,
+     900.0
+    ]
+   },
+   "file": "ofl/hubotsans/HubotSans[wdth,wght].ttf"
+  },
+  {
+   "id": "calsans",
+   "family": "Cal Sans",
+   "designer": "Mark Davis, Cal.com Inc.",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "tight, heavy, software",
+   "axes": {
+    "GEOM": [
+     0.0,
+     100.0
+    ],
+    "SHRP": [
+     0.0,
+     100.0
+    ],
+    "YTAS": [
+     720.0,
+     800.0
+    ],
+    "opsz": [
+     8.0,
+     48.0
+    ],
+    "wght": [
+     400.0,
+     700.0
+    ]
+   },
+   "file": "ofl/calsans/CalSans[GEOM,SHRP,opsz,wght].ttf"
+  },
+  {
+   "id": "rethinksans",
+   "family": "Rethink Sans",
+   "designer": "Hans Thiessen",
+   "license": "OFL",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "mood": "friendly, sharp, consumer",
+   "axes": {
+    "wght": [
+     400.0,
+     800.0
+    ]
+   },
+   "file": "ofl/rethinksans/RethinkSans[wght].ttf"
+  },
+  {
+   "id": "hankengrotesk",
+   "family": "Hanken Grotesk",
+   "designer": "Alfredo Marco Pradil, Hanken Design Co.",
+   "license": "OFL",
+   "roles": [
+    "text"
+   ],
+   "mood": "humanist, neutral",
+   "axes": {
+    "wght": [
+     100.0,
+     900.0
+    ]
+   },
+   "file": "ofl/hankengrotesk/HankenGrotesk[wght].ttf"
+  },
+  {
+   "id": "wixmadefordisplay",
+   "family": "Wix Madefor Display",
+   "designer": "Dalton Maag",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "product, quality",
+   "axes": {
+    "wght": [
+     400.0,
+     800.0
+    ]
+   },
+   "file": "ofl/wixmadefordisplay/WixMadeforDisplay[wght].ttf"
+  },
+  {
+   "id": "wixmadefortext",
+   "family": "Wix Madefor Text",
+   "designer": "Dalton Maag",
+   "license": "OFL",
+   "roles": [
+    "text"
+   ],
+   "mood": "product, quiet",
+   "axes": {
+    "wght": [
+     400.0,
+     800.0
+    ]
+   },
+   "file": "ofl/wixmadefortext/WixMadeforText[wght].ttf"
+  },
+  {
+   "id": "afacadflux",
+   "family": "Afacad Flux",
+   "designer": "Kristian M\u00f6ller, Dicotype",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "slanting, playful",
+   "axes": {
+    "slnt": [
+     -14.0,
+     14.0
+    ],
+    "wght": [
+     100.0,
+     1000.0
+    ]
+   },
+   "file": "ofl/afacadflux/AfacadFlux[slnt,wght].ttf"
+  },
+  {
+   "id": "sciencegothic",
+   "family": "Science Gothic",
+   "designer": "Thomas Phinney, Vassil Kateliev, Brandon Buerkle",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "hardware, aerospace, spec sheet, extreme widths",
+   "axes": {
+    "CTRS": [
+     0.0,
+     85.0
+    ],
+    "slnt": [
+     -10.0,
+     0.0
+    ],
+    "wdth": [
+     50.0,
+     200.0
+    ],
+    "wght": [
+     100.0,
+     900.0
+    ]
+   },
+   "file": "ofl/sciencegothic/ScienceGothic[CTRS,slnt,wdth,wght].ttf"
+  },
+  {
+   "id": "anybody",
+   "family": "Anybody",
+   "designer": "Tyler Finck",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "loud, stretchy, sport",
+   "axes": {
+    "wdth": [
+     50.0,
+     150.0
+    ],
+    "wght": [
+     100.0,
+     900.0
+    ]
+   },
+   "file": "ofl/anybody/Anybody[wdth,wght].ttf"
+  },
+  {
+   "id": "bigshoulders",
+   "family": "Big Shoulders",
+   "designer": "Patric King",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "industrial, condensed",
+   "axes": {
+    "opsz": [
+     10.0,
+     72.0
+    ],
+    "wght": [
+     100.0,
+     900.0
+    ]
+   },
+   "file": "ofl/bigshoulders/BigShoulders[opsz,wght].ttf"
+  },
+  {
+   "id": "bigshouldersstencil",
+   "family": "Big Shoulders Stencil",
+   "designer": "Patric King",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "stencil, logistics, hardware",
+   "axes": {
+    "opsz": [
+     10.0,
+     72.0
+    ],
+    "wght": [
+     100.0,
+     900.0
+    ]
+   },
+   "file": "ofl/bigshouldersstencil/BigShouldersStencil[opsz,wght].ttf"
+  },
+  {
+   "id": "sofiasansextracondensed",
+   "family": "Sofia Sans Extra Condensed",
+   "designer": "Lettersoup, Botio Nikoltchev, Ani Petrova",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "tall, editorial, hairline to black",
+   "axes": {
+    "wght": [
+     1.0,
+     1000.0
+    ]
+   },
+   "file": "ofl/sofiasansextracondensed/SofiaSansExtraCondensed[wght].ttf"
+  },
+  {
+   "id": "leaguegothic",
+   "family": "League Gothic",
+   "designer": "Tyler Finck, Caroline Hadilaksono, Micah Rich",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "classic condensed gothic",
+   "axes": {
+    "wdth": [
+     75.0,
+     100.0
+    ]
+   },
+   "file": "ofl/leaguegothic/LeagueGothic[wdth].ttf"
+  },
+  {
+   "id": "boldonse",
+   "family": "Boldonse",
+   "designer": "Universitype",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "ultra wide, black, poster",
+   "axes": {},
+   "file": "ofl/boldonse/Boldonse-Regular.ttf"
+  },
+  {
+   "id": "tektur",
+   "family": "Tektur",
+   "designer": "Adam Jagosz",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "angular, tech, gaming",
+   "axes": {
+    "wdth": [
+     75.0,
+     100.0
+    ],
+    "wght": [
+     400.0,
+     900.0
+    ]
+   },
+   "file": "ofl/tektur/Tektur[wdth,wght].ttf"
+  },
+  {
+   "id": "geist",
+   "family": "Geist",
+   "designer": "Andr\u00e9s Briganti, Mateo Zaragoza, Guillermo Rauch, Evil Rabbit, Jos\u00e9 Rago, Facundo Santana",
+   "license": "OFL",
+   "roles": [
+    "text"
+   ],
+   "mood": "developer, neutral",
+   "axes": {
+    "wght": [
+     100.0,
+     900.0
+    ]
+   },
+   "file": "ofl/geist/Geist[wght].ttf"
+  },
+  {
+   "id": "geistmono",
+   "family": "Geist Mono",
+   "designer": "Andr\u00e9s Briganti, Mateo Zaragoza, Guillermo Rauch, Evil Rabbit, Jos\u00e9 Rago, Facundo Santana",
+   "license": "OFL",
+   "roles": [
+    "mono"
+   ],
+   "mood": "developer",
+   "axes": {
+    "wght": [
+     100.0,
+     900.0
+    ]
+   },
+   "file": "ofl/geistmono/GeistMono[wght].ttf"
+  },
+  {
+   "id": "atkinsonhyperlegiblenext",
+   "family": "Atkinson Hyperlegible Next",
+   "designer": "Braille Institute, Applied Design Works, Elliott Scott, Megan Eiswerth, Letters From Sweden",
+   "license": "OFL",
+   "roles": [
+    "text"
+   ],
+   "mood": "legible, captions",
+   "axes": {
+    "wght": [
+     200.0,
+     800.0
+    ]
+   },
+   "file": "ofl/atkinsonhyperlegiblenext/AtkinsonHyperlegibleNext[wght].ttf"
+  },
+  {
+   "id": "fraunces",
+   "family": "Fraunces",
+   "designer": "Undercase Type, Phaedra Charles, Flavia Zimbardi",
+   "license": "OFL",
+   "roles": [
+    "serif",
+    "display"
+   ],
+   "mood": "warm, soft, food, wellness",
+   "axes": {
+    "SOFT": [
+     0.0,
+     100.0
+    ],
+    "WONK": [
+     0.0,
+     1.0
+    ],
+    "opsz": [
+     9.0,
+     144.0
+    ],
+    "wght": [
+     100.0,
+     900.0
+    ]
+   },
+   "file": "ofl/fraunces/Fraunces[SOFT,WONK,opsz,wght].ttf"
+  },
+  {
+   "id": "fraunces-italic",
+   "family": "Fraunces Italic",
+   "designer": "Undercase Type, Phaedra Charles, Flavia Zimbardi",
+   "license": "OFL",
+   "roles": [
+    "serif",
+    "display"
+   ],
+   "mood": "warm, soft, food, wellness, italic",
+   "axes": {
+    "SOFT": [
+     0.0,
+     100.0
+    ],
+    "WONK": [
+     0.0,
+     1.0
+    ],
+    "opsz": [
+     9.0,
+     144.0
+    ],
+    "wght": [
+     100.0,
+     900.0
+    ]
+   },
+   "file": "ofl/fraunces/Fraunces-Italic[SOFT,WONK,opsz,wght].ttf"
+  },
+  {
+   "id": "newsreader",
+   "family": "Newsreader",
+   "designer": "Production Type",
+   "license": "OFL",
+   "roles": [
+    "serif",
+    "text"
+   ],
+   "mood": "editorial, calm",
+   "axes": {
+    "opsz": [
+     6.0,
+     72.0
+    ],
+    "wght": [
+     200.0,
+     800.0
+    ]
+   },
+   "file": "ofl/newsreader/Newsreader[opsz,wght].ttf"
+  },
+  {
+   "id": "newsreader-italic",
+   "family": "Newsreader Italic",
+   "designer": "Production Type",
+   "license": "OFL",
+   "roles": [
+    "serif",
+    "text"
+   ],
+   "mood": "editorial, calm, italic",
+   "axes": {
+    "opsz": [
+     6.0,
+     72.0
+    ],
+    "wght": [
+     200.0,
+     800.0
+    ]
+   },
+   "file": "ofl/newsreader/Newsreader-Italic[opsz,wght].ttf"
+  },
+  {
+   "id": "youngserif",
+   "family": "Young Serif",
+   "designer": "Bastien Sozeau",
+   "license": "OFL",
+   "roles": [
+    "serif",
+    "display"
+   ],
+   "mood": "chunky, friendly, retro",
+   "axes": {},
+   "file": "ofl/youngserif/YoungSerif-Regular.ttf"
+  },
+  {
+   "id": "gloock",
+   "family": "Gloock",
+   "designer": "Duarte Pinto",
+   "license": "OFL",
+   "roles": [
+    "serif",
+    "display"
+   ],
+   "mood": "high contrast, punchy",
+   "axes": {},
+   "file": "ofl/gloock/Gloock-Regular.ttf"
+  },
+  {
+   "id": "bodonimoda",
+   "family": "Bodoni Moda",
+   "designer": "Owen Earl",
+   "license": "OFL",
+   "roles": [
+    "serif",
+    "display"
+   ],
+   "mood": "luxury, fashion",
+   "axes": {
+    "opsz": [
+     6.0,
+     96.0
+    ],
+    "wght": [
+     400.0,
+     900.0
+    ]
+   },
+   "file": "ofl/bodonimoda/BodoniModa[opsz,wght].ttf"
+  },
+  {
+   "id": "bodonimoda-italic",
+   "family": "Bodoni Moda Italic",
+   "designer": "Owen Earl",
+   "license": "OFL",
+   "roles": [
+    "serif",
+    "display"
+   ],
+   "mood": "luxury, fashion, italic",
+   "axes": {
+    "opsz": [
+     6.0,
+     96.0
+    ],
+    "wght": [
+     400.0,
+     900.0
+    ]
+   },
+   "file": "ofl/bodonimoda/BodoniModa-Italic[opsz,wght].ttf"
+  },
+  {
+   "id": "librecasloncondensed",
+   "family": "Libre Caslon Condensed",
+   "designer": "Pablo Impallari, Rodrigo Fuenzalida, Ertekin Erdin",
+   "license": "OFL",
+   "roles": [
+    "serif",
+    "display"
+   ],
+   "mood": "magazine cover, old style",
+   "axes": {
+    "wght": [
+     400.0,
+     700.0
+    ]
+   },
+   "file": "ofl/librecasloncondensed/LibreCaslonCondensed[wght].ttf"
+  },
+  {
+   "id": "librecasloncondensed-italic",
+   "family": "Libre Caslon Condensed Italic",
+   "designer": "Pablo Impallari, Rodrigo Fuenzalida, Ertekin Erdin",
+   "license": "OFL",
+   "roles": [
+    "serif",
+    "display"
+   ],
+   "mood": "magazine cover, old style, italic",
+   "axes": {
+    "wght": [
+     400.0,
+     700.0
+    ]
+   },
+   "file": "ofl/librecasloncondensed/LibreCaslonCondensed-Italic[wght].ttf"
+  },
+  {
+   "id": "playfair",
+   "family": "Playfair",
+   "designer": "Claus Eggers S\u00f8rensen",
+   "license": "OFL",
+   "roles": [
+    "serif",
+    "display"
+   ],
+   "mood": "razor hairlines, huge sizes",
+   "axes": {
+    "opsz": [
+     5.0,
+     1200.0
+    ],
+    "wdth": [
+     87.5,
+     112.5
+    ],
+    "wght": [
+     300.0,
+     900.0
+    ]
+   },
+   "file": "ofl/playfair/Playfair[opsz,wdth,wght].ttf"
+  },
+  {
+   "id": "playfair-italic",
+   "family": "Playfair Italic",
+   "designer": "Claus Eggers S\u00f8rensen",
+   "license": "OFL",
+   "roles": [
+    "serif",
+    "display"
+   ],
+   "mood": "razor hairlines, huge sizes, italic",
+   "axes": {
+    "opsz": [
+     5.0,
+     1200.0
+    ],
+    "wdth": [
+     87.5,
+     112.5
+    ],
+    "wght": [
+     300.0,
+     900.0
+    ]
+   },
+   "file": "ofl/playfair/Playfair-Italic[opsz,wdth,wght].ttf"
+  },
+  {
+   "id": "robotoserif",
+   "family": "Roboto Serif",
+   "designer": "Commercial Type, Greg Gazdowicz",
+   "license": "OFL",
+   "roles": [
+    "serif",
+    "display"
+   ],
+   "mood": "flexible widths",
+   "axes": {
+    "GRAD": [
+     -50.0,
+     100.0
+    ],
+    "opsz": [
+     8.0,
+     144.0
+    ],
+    "wdth": [
+     50.0,
+     150.0
+    ],
+    "wght": [
+     100.0,
+     900.0
+    ]
+   },
+   "file": "ofl/robotoserif/RobotoSerif[GRAD,opsz,wdth,wght].ttf"
+  },
+  {
+   "id": "robotoserif-italic",
+   "family": "Roboto Serif Italic",
+   "designer": "Commercial Type, Greg Gazdowicz",
+   "license": "OFL",
+   "roles": [
+    "serif",
+    "display"
+   ],
+   "mood": "flexible widths, italic",
+   "axes": {
+    "GRAD": [
+     -50.0,
+     100.0
+    ],
+    "opsz": [
+     8.0,
+     144.0
+    ],
+    "wdth": [
+     50.0,
+     150.0
+    ],
+    "wght": [
+     100.0,
+     900.0
+    ]
+   },
+   "file": "ofl/robotoserif/RobotoSerif-Italic[GRAD,opsz,wdth,wght].ttf"
+  },
+  {
+   "id": "imbue",
+   "family": "Imbue",
+   "designer": "Tyler Finck, ETC",
+   "license": "OFL",
+   "roles": [
+    "serif",
+    "display"
+   ],
+   "mood": "condensed didone, fashion",
+   "axes": {
+    "opsz": [
+     10.0,
+     100.0
+    ],
+    "wght": [
+     100.0,
+     900.0
+    ]
+   },
+   "file": "ofl/imbue/Imbue[opsz,wght].ttf"
+  },
+  {
+   "id": "literata",
+   "family": "Literata",
+   "designer": "TypeTogether",
+   "license": "OFL",
+   "roles": [
+    "serif",
+    "text"
+   ],
+   "mood": "bookish",
+   "axes": {
+    "opsz": [
+     7.0,
+     72.0
+    ],
+    "wght": [
+     200.0,
+     900.0
+    ]
+   },
+   "file": "ofl/literata/Literata[opsz,wght].ttf"
+  },
+  {
+   "id": "literata-italic",
+   "family": "Literata Italic",
+   "designer": "TypeTogether",
+   "license": "OFL",
+   "roles": [
+    "serif",
+    "text"
+   ],
+   "mood": "bookish, italic",
+   "axes": {
+    "opsz": [
+     7.0,
+     72.0
+    ],
+    "wght": [
+     200.0,
+     900.0
+    ]
+   },
+   "file": "ofl/literata/Literata-Italic[opsz,wght].ttf"
+  },
+  {
+   "id": "brygada1918",
+   "family": "Brygada 1918",
+   "designer": "Capitalics, Mateusz Machalski, Borys Kosmynka, Ania Wielu\u0144ska, Przemys\u0142aw Hoffer",
+   "license": "OFL",
+   "roles": [
+    "serif",
+    "display"
+   ],
+   "mood": "heritage, revival",
+   "axes": {
+    "wght": [
+     400.0,
+     700.0
+    ]
+   },
+   "file": "ofl/brygada1918/Brygada1918[wght].ttf"
+  },
+  {
+   "id": "brygada1918-italic",
+   "family": "Brygada 1918 Italic",
+   "designer": "Capitalics, Mateusz Machalski, Borys Kosmynka, Ania Wielu\u0144ska, Przemys\u0142aw Hoffer",
+   "license": "OFL",
+   "roles": [
+    "serif",
+    "display"
+   ],
+   "mood": "heritage, revival, italic",
+   "axes": {
+    "wght": [
+     400.0,
+     700.0
+    ]
+   },
+   "file": "ofl/brygada1918/Brygada1918-Italic[wght].ttf"
+  },
+  {
+   "id": "martianmono",
+   "family": "Martian Mono",
+   "designer": "Roman Shamin, Evil Martians",
+   "license": "OFL",
+   "roles": [
+    "mono",
+    "display"
+   ],
+   "mood": "technical, width range",
+   "axes": {
+    "wdth": [
+     75.0,
+     112.5
+    ],
+    "wght": [
+     100.0,
+     800.0
+    ]
+   },
+   "file": "ofl/martianmono/MartianMono[wdth,wght].ttf"
+  },
+  {
+   "id": "recursive",
+   "family": "Recursive",
+   "designer": "Arrow Type, Stephen Nixon",
+   "license": "OFL",
+   "roles": [
+    "mono",
+    "display"
+   ],
+   "mood": "code to casual",
+   "axes": {
+    "CASL": [
+     0.0,
+     1.0
+    ],
+    "CRSV": [
+     0.0,
+     1.0
+    ],
+    "MONO": [
+     0.0,
+     1.0
+    ],
+    "slnt": [
+     -15.0,
+     0.0
+    ],
+    "wght": [
+     300.0,
+     1000.0
+    ]
+   },
+   "file": "ofl/recursive/Recursive[CASL,CRSV,MONO,slnt,wght].ttf"
+  },
+  {
+   "id": "sono",
+   "family": "Sono",
+   "designer": "Tyler Finck",
+   "license": "OFL",
+   "roles": [
+    "mono",
+    "display"
+   ],
+   "mood": "soft, proportional to mono",
+   "axes": {
+    "MONO": [
+     0.0,
+     1.0
+    ],
+    "wght": [
+     200.0,
+     800.0
+    ]
+   },
+   "file": "ofl/sono/Sono[MONO,wght].ttf"
+  },
+  {
+   "id": "fragmentmono",
+   "family": "Fragment Mono",
+   "designer": "Wei Huang, URW Design Studio",
+   "license": "OFL",
+   "roles": [
+    "mono"
+   ],
+   "mood": "swiss, precise labels",
+   "axes": {},
+   "file": "ofl/fragmentmono/FragmentMono-Regular.ttf"
+  },
+  {
+   "id": "azeretmono",
+   "family": "Azeret Mono",
+   "designer": "Displaay, Martin V\u00e1cha",
+   "license": "OFL",
+   "roles": [
+    "mono",
+    "display"
+   ],
+   "mood": "premium mono",
+   "axes": {
+    "wght": [
+     100.0,
+     900.0
+    ]
+   },
+   "file": "ofl/azeretmono/AzeretMono[wght].ttf"
+  },
+  {
+   "id": "datatype",
+   "family": "Datatype",
+   "designer": "Frank Tisellano",
+   "license": "OFL",
+   "roles": [
+    "mono"
+   ],
+   "mood": "readouts, data",
+   "axes": {
+    "wdth": [
+     50.0,
+     150.0
+    ],
+    "wght": [
+     100.0,
+     900.0
+    ]
+   },
+   "file": "ofl/datatype/Datatype[wdth,wght].ttf"
+  },
+  {
+   "id": "intelonemono",
+   "family": "Intel One Mono",
+   "designer": "Intel Corporation, Frere-Jones Type",
+   "license": "OFL",
+   "roles": [
+    "mono"
+   ],
+   "mood": "legible",
+   "axes": {
+    "wght": [
+     300.0,
+     700.0
+    ]
+   },
+   "file": "ofl/intelonemono/IntelOneMono[wght].ttf"
+  },
+  {
+   "id": "kodemono",
+   "family": "Kode Mono",
+   "designer": "Isa Ozler",
+   "license": "OFL",
+   "roles": [
+    "mono"
+   ],
+   "mood": "angular",
+   "axes": {
+    "ROND": [
+     0.0,
+     100.0
+    ],
+    "wdth": [
+     75.0,
+     125.0
+    ],
+    "wght": [
+     400.0,
+     700.0
+    ]
+   },
+   "file": "ofl/kodemono/KodeMono[ROND,wdth,wght].ttf"
+  },
+  {
+   "id": "doto",
+   "family": "Doto",
+   "designer": "\u00d3liver Lalan",
+   "license": "OFL",
+   "roles": [
+    "pixel",
+    "display"
+   ],
+   "mood": "dot matrix, LED",
+   "axes": {
+    "ROND": [
+     0.0,
+     100.0
+    ],
+    "wght": [
+     100.0,
+     900.0
+    ]
+   },
+   "file": "ofl/doto/Doto[ROND,wght].ttf"
+  },
+  {
+   "id": "tiny5",
+   "family": "Tiny5",
+   "designer": "Stefan Schmidt",
+   "license": "OFL",
+   "roles": [
+    "pixel",
+    "display"
+   ],
+   "mood": "five pixel, printer",
+   "axes": {
+    "BLED": [
+     0.0,
+     100.0
+    ],
+    "JITT": [
+     0.0,
+     100.0
+    ],
+    "ROND": [
+     0.0,
+     100.0
+    ],
+    "wdth": [
+     50.0,
+     200.0
+    ],
+    "wght": [
+     100.0,
+     900.0
+    ]
+   },
+   "file": "ofl/tiny5/Tiny5[BLED,JITT,ROND,wdth,wght].ttf"
+  },
+  {
+   "id": "workbench",
+   "family": "Workbench",
+   "designer": "Jens Kut\u00edlek",
+   "license": "OFL",
+   "roles": [
+    "pixel",
+    "display"
+   ],
+   "mood": "CRT, retro",
+   "axes": {
+    "BLED": [
+     0.0,
+     100.0
+    ],
+    "SCAN": [
+     -53.0,
+     100.0
+    ]
+   },
+   "file": "ofl/workbench/Workbench[BLED,SCAN].ttf"
+  },
+  {
+   "id": "handjet",
+   "family": "Handjet",
+   "designer": "Rosetta, David B\u0159ezina",
+   "license": "OFL",
+   "roles": [
+    "pixel",
+    "display"
+   ],
+   "mood": "modular elements",
+   "axes": {
+    "ELGR": [
+     1.0,
+     2.0
+    ],
+    "ELSH": [
+     0.0,
+     16.0
+    ],
+    "wght": [
+     100.0,
+     900.0
+    ]
+   },
+   "file": "ofl/handjet/Handjet[ELGR,ELSH,wght].ttf"
+  },
+  {
+   "id": "pixelifysans",
+   "family": "Pixelify Sans",
+   "designer": "Stefie Justprince",
+   "license": "OFL",
+   "roles": [
+    "pixel",
+    "display"
+   ],
+   "mood": "friendly game",
+   "axes": {
+    "wght": [
+     400.0,
+     700.0
+    ]
+   },
+   "file": "ofl/pixelifysans/PixelifySans[wght].ttf"
+  },
+  {
+   "id": "bagelfatone",
+   "family": "Bagel Fat One",
+   "designer": "Kyungwon Kim, JAMO",
+   "license": "OFL",
+   "roles": [
+    "odd",
+    "display"
+   ],
+   "mood": "fat, playful",
+   "axes": {},
+   "file": "ofl/bagelfatone/BagelFatOne-Regular.ttf"
+  },
+  {
+   "id": "delagothicone",
+   "family": "Dela Gothic One",
+   "designer": "artakana",
+   "license": "OFL",
+   "roles": [
+    "odd",
+    "display"
+   ],
+   "mood": "heavy, poster",
+   "axes": {},
+   "file": "ofl/delagothicone/DelaGothicOne-Regular.ttf"
+  },
+  {
+   "id": "shrikhand",
+   "family": "Shrikhand",
+   "designer": "Jonny Pinhorn",
+   "license": "OFL",
+   "roles": [
+    "odd",
+    "display"
+   ],
+   "mood": "display script, loud",
+   "axes": {},
+   "file": "ofl/shrikhand/Shrikhand-Regular.ttf"
+  },
+  {
+   "id": "rubikmonoone",
+   "family": "Rubik Mono One",
+   "designer": "Hubert and Fischer",
+   "license": "OFL",
+   "roles": [
+    "odd",
+    "display"
+   ],
+   "mood": "blocky, heavy",
+   "axes": {},
+   "file": "ofl/rubikmonoone/RubikMonoOne-Regular.ttf"
+  },
+  {
+   "id": "schibstedgrotesk",
+   "family": "Schibsted Grotesk",
+   "designer": "Bakken & B\u00e6ck, Henrik Kongsvoll",
+   "license": "OFL",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "mood": "news, confident, fintech",
+   "axes": {
+    "wght": [
+     400.0,
+     900.0
+    ]
+   },
+   "file": "ofl/schibstedgrotesk/SchibstedGrotesk[wght].ttf"
+  },
+  {
+   "id": "radiocanadabig",
+   "family": "Radio Canada Big",
+   "designer": "\u00c9tienne Aubert Bonn",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "warm, public service",
+   "axes": {
+    "wght": [
+     400.0,
+     700.0
+    ]
+   },
+   "file": "ofl/radiocanadabig/RadioCanadaBig[wght].ttf"
+  },
+  {
+   "id": "onest",
+   "family": "Onest",
+   "designer": "Dmitri Voloshin, Andrey Kudryavtsev",
+   "license": "OFL",
+   "roles": [
+    "text"
+   ],
+   "mood": "neutral",
+   "axes": {
+    "wght": [
+     100.0,
+     900.0
+    ]
+   },
+   "file": "ofl/onest/Onest[wght].ttf"
+  },
+  {
+   "id": "instrumentsans",
+   "family": "Instrument Sans",
+   "designer": "Rodrigo Fuenzalida, Jordan Egstad",
+   "license": "OFL",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "mood": "neutral, precise",
+   "axes": {
+    "wdth": [
+     75.0,
+     100.0
+    ],
+    "wght": [
+     400.0,
+     700.0
+    ]
+   },
+   "file": "ofl/instrumentsans/InstrumentSans[wdth,wght].ttf"
+  },
+  {
+   "id": "archivo",
+   "family": "Archivo",
+   "designer": "Omnibus-Type",
+   "license": "OFL",
+   "roles": [
+    "display"
+   ],
+   "mood": "workhorse, width extremes",
+   "axes": {
+    "wdth": [
+     62.0,
+     125.0
+    ],
+    "wght": [
+     100.0,
+     900.0
+    ]
+   },
+   "file": "ofl/archivo/Archivo[wdth,wght].ttf"
+  },
+  {
+   "id": "climatecrisis",
+   "family": "Climate Crisis",
+   "designer": "Daniel Coull, Eino Korkala",
+   "license": "OFL",
+   "roles": [
+    "odd",
+    "display"
+   ],
+   "mood": "melting, time axis",
+   "axes": {
+    "YEAR": [
+     1979.0,
+     2050.0
+    ]
+   },
+   "file": "ofl/climatecrisis/ClimateCrisis[YEAR].ttf"
+  },
+  {
+   "id": "redditmono",
+   "family": "Reddit Mono",
+   "designer": "Stephen Hutchings, OrangeRed",
+   "license": "OFL",
+   "roles": [
+    "mono"
+   ],
+   "mood": "plain",
+   "axes": {
+    "wght": [
+     200.0,
+     900.0
+    ]
+   },
+   "file": "ofl/redditmono/RedditMono[wght].ttf"
+  },
+  {
+   "id": "launchsans450",
+   "family": "Launch Sans 450",
+   "designer": "Mona Sans Project Authors, Leonxlnx",
+   "license": "OFL",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "mood": "open counters, light at poster scale",
+   "axes": {},
+   "file": "fonts/launchsans450.ttf"
+  },
+  {
+   "id": "launchsans500",
+   "family": "Launch Sans 500",
+   "designer": "Mona Sans Project Authors, Leonxlnx",
+   "license": "OFL",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "mood": "tight lines and big numerals",
+   "axes": {},
+   "file": "fonts/launchsans500.ttf"
+  },
+  {
+   "id": "launchsans550",
+   "family": "Launch Sans 550",
+   "designer": "Mona Sans Project Authors, Leonxlnx",
+   "license": "OFL",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "mood": "strong short labels",
+   "axes": {},
+   "file": "fonts/launchsans550.ttf"
+  }
+ ]
+}

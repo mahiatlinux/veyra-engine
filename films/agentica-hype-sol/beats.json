@@ -1,0 +1,222 @@
+[
+  {
+    "from": 0,
+    "to": 1.757,
+    "name": "Strike",
+    "idea": "Lead with the real icon, then send the sentence sideways.",
+    "words": "Just text agentica",
+    "focus": [
+      "Strike"
+    ],
+    "carries": []
+  },
+  {
+    "from": 1.757,
+    "to": 3.53,
+    "name": "Send",
+    "idea": "Zoom through the arrow as the message goes out.",
+    "words": "Clear my Friday.",
+    "focus": [
+      "Send"
+    ],
+    "carries": []
+  },
+  {
+    "from": 3.53,
+    "to": 5.287,
+    "name": "Reply",
+    "idea": "Find the reply inside three dots.",
+    "words": "On it. One chat.",
+    "focus": [
+      "Reply"
+    ],
+    "carries": []
+  },
+  {
+    "from": 5.287,
+    "to": 8.817,
+    "name": "Across",
+    "idea": "The second line comes apart on four hits.",
+    "words": "Across your apps. Email. Files. Tasks. Calendar.",
+    "focus": [
+      "Across"
+    ],
+    "carries": []
+  },
+  {
+    "from": 8.817,
+    "to": 12.347,
+    "name": "Link",
+    "idea": "Four app connections race across the frame.",
+    "words": "Gmail, Google Calendar, Google Drive, Google Tasks",
+    "focus": [
+      "Link"
+    ],
+    "carries": []
+  },
+  {
+    "from": 12.347,
+    "to": 15.877,
+    "name": "Rights",
+    "idea": "Carry the eye from Send and delete to Ask.",
+    "words": "You set the limits. Send and delete. Ask",
+    "focus": [
+      "Rights"
+    ],
+    "carries": []
+  },
+  {
+    "from": 15.877,
+    "to": 19.412,
+    "name": "Approve",
+    "idea": "Leave a draft waiting for permission.",
+    "words": "Before it sends",
+    "focus": [
+      "Approve"
+    ],
+    "carries": []
+  },
+  {
+    "from": 19.412,
+    "to": 21.176,
+    "name": "Mind",
+    "idea": "A change of mind interrupts the click.",
+    "words": "Wait.",
+    "focus": [
+      "Mind"
+    ],
+    "carries": []
+  },
+  {
+    "from": 21.176,
+    "to": 22.937,
+    "name": "Pivot",
+    "idea": "Part the question around the busy pill.",
+    "words": "Changed your mind?",
+    "focus": [
+      "Pivot"
+    ],
+    "carries": []
+  },
+  {
+    "from": 22.937,
+    "to": 26.471,
+    "name": "Run",
+    "idea": "The words fly from the composer into the conversation.",
+    "words": "Keep my run.",
+    "focus": [
+      "Run"
+    ],
+    "carries": []
+  },
+  {
+    "from": 26.471,
+    "to": 29.997,
+    "name": "Adjust",
+    "idea": "Return to the action and approve.",
+    "words": "Change course. Allow",
+    "focus": [
+      "Adjust"
+    ],
+    "carries": []
+  },
+  {
+    "from": 29.997,
+    "to": 33.529,
+    "name": "Results",
+    "idea": "Calendar and email updates land in the same chat.",
+    "words": "Run kept. Review moved. Lunch moved. Ana knows.",
+    "focus": [
+      "Results"
+    ],
+    "carries": []
+  },
+  {
+    "from": 33.529,
+    "to": 35.294,
+    "name": "Friday",
+    "idea": "Read the cleared day on the rebound.",
+    "words": "Friday is yours.",
+    "focus": [
+      "Friday"
+    ],
+    "carries": []
+  },
+  {
+    "from": 35.294,
+    "to": 38.824,
+    "name": "Files",
+    "idea": "Take the request through three file extensions.",
+    "words": "Ask for a file. Chart my week.",
+    "focus": [
+      "Files"
+    ],
+    "carries": []
+  },
+  {
+    "from": 38.824,
+    "to": 42.353,
+    "name": "Preview",
+    "idea": "The image grows out of the returned file.",
+    "words": "Week.png. Friday. 0 meetings.",
+    "focus": [
+      "Preview"
+    ],
+    "carries": []
+  },
+  {
+    "from": 42.353,
+    "to": 45.882,
+    "name": "Repeat",
+    "idea": "Minutes race toward nine.",
+    "words": "Every Monday. 9:00",
+    "focus": [
+      "Repeat"
+    ],
+    "carries": []
+  },
+  {
+    "from": 45.882,
+    "to": 49.412,
+    "name": "Clock",
+    "idea": "Land on the recurring run in Schedule",
+    "words": "Schedule it.",
+    "focus": [
+      "Clock"
+    ],
+    "carries": []
+  },
+  {
+    "from": 49.412,
+    "to": 52.941,
+    "name": "Loop",
+    "idea": "Race back through the conversation.",
+    "words": "Same thread.",
+    "focus": [
+      "Loop"
+    ],
+    "carries": []
+  },
+  {
+    "from": 52.941,
+    "to": 56.471,
+    "name": "Reach",
+    "idea": "Swap the two nouns around the same word.",
+    "words": "Your apps. Your call.",
+    "focus": [
+      "Reach"
+    ],
+    "carries": []
+  },
+  {
+    "from": 56.471,
+    "to": 60,
+    "name": "Name",
+    "idea": "The three dots gather to complete the icon.",
+    "words": "agentica",
+    "focus": [
+      "Name"
+    ],
+    "carries": []
+  }
+]

@@ -1,0 +1,116 @@
+[
+  {
+    "name": "Chalk",
+    "from": 0,
+    "to": 1.6419077404222135,
+    "idea": "Read the weight plate as a letter",
+    "words": "ONE MORE REP.",
+    "focus": [
+      "one",
+      "more",
+      "rep"
+    ],
+    "carries": []
+  },
+  {
+    "name": "Increment",
+    "from": 1.6419077404222135,
+    "to": 3.0492572322126823,
+    "idea": "Tap the plus once",
+    "words": "Reps 8 9",
+    "focus": [
+      "count",
+      "plus"
+    ],
+    "carries": []
+  },
+  {
+    "name": "Log",
+    "from": 3.0492572322126823,
+    "to": 4.4566067240031515,
+    "idea": "Check off the set",
+    "words": "Bench Press 60 9",
+    "focus": [
+      "exercise",
+      "tick"
+    ],
+    "carries": [
+      "count"
+    ]
+  },
+  {
+    "name": "Record",
+    "from": 4.4566067240031515,
+    "to": 5.629397967161875,
+    "idea": "Get a live record",
+    "words": "PR",
+    "focus": [
+      "pr"
+    ],
+    "carries": [
+      "tick"
+    ]
+  },
+  {
+    "name": "Medal",
+    "from": 5.629397967161875,
+    "to": 7.505863956215833,
+    "idea": "Turn the plate into a medal",
+    "words": "PERSONAL BEST",
+    "focus": [
+      "best",
+      "plate"
+    ],
+    "carries": []
+  },
+  {
+    "name": "Drink",
+    "from": 7.505863956215833,
+    "to": 9.85144644253328,
+    "idea": "Top up during rest",
+    "words": "1,500 ml + 500 ml Goal reached",
+    "focus": [
+      "amount",
+      "added"
+    ],
+    "carries": [
+      "surface"
+    ]
+  },
+  {
+    "name": "Clock",
+    "from": 9.85144644253328,
+    "to": 11.727912431587239,
+    "idea": "Run out the rest",
+    "words": "Rest over",
+    "focus": [
+      "digits",
+      "rest"
+    ],
+    "carries": []
+  },
+  {
+    "name": "Encore",
+    "from": 11.727912431587239,
+    "to": 13.135261923377708,
+    "idea": "Go back for another set",
+    "words": "AGAIN.",
+    "focus": [
+      "again"
+    ],
+    "carries": []
+  },
+  {
+    "name": "Brand",
+    "from": 13.135261923377708,
+    "to": 15,
+    "idea": "Name the logbook",
+    "words": "Masha Your gym logbook",
+    "focus": [
+      "brand",
+      "mark"
+    ],
+    "carries": [],
+    "hold": true
+  }
+]

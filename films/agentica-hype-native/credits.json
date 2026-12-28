@@ -1,0 +1,43 @@
+{
+  "film.ts": {
+    "title": "A launch in a message",
+    "by": "Original typography, citrus shader, Pulp design, packaging, clock and movement for this film",
+    "licence": "Original material. The agentica interface and glyphs follow the supplied app. No stock imagery."
+  },
+  "assets/inter.ttf": {
+    "title": "Inter Variable Latin",
+    "by": "The Inter Project Authors",
+    "licence": "SIL Open Font License 1.1, assets/Inter-OFL",
+    "page": "product/frontend/node_modules/@fontsource-variable/inter/files/inter-latin-opsz-normal.woff2"
+  },
+  "assets/DejaVuSansMono.ttf": {
+    "title": "DejaVu Sans Mono",
+    "by": "Bitstream and the DejaVu project",
+    "licence": "Bitstream Vera licence and public domain DejaVu changes, assets/DejaVu-LICENSE"
+  },
+  "display": {
+    "title": "Google Sans Flex",
+    "by": "Google",
+    "licence": "SIL Open Font License, project assets/fonts.json"
+  },
+  "serif": {
+    "title": "Newsreader Italic",
+    "by": "Production Type",
+    "licence": "SIL Open Font License, project assets/fonts.json"
+  },
+  "pulp": {
+    "title": "Shrikhand",
+    "by": "Jonny Pinhorn",
+    "licence": "SIL Open Font License, project assets/fonts.json"
+  },
+  "audio/music.wav": {
+    "title": "Original instrumental for A launch in a message",
+    "by": "Stable Audio 3 Medium, generated locally with seed 7581",
+    "licence": "Stability AI Community License. See project DECISIONS.md for the model terms."
+  },
+  "effects": {
+    "title": "Wyzowl SFX Kit",
+    "by": "Wyzowl",
+    "licence": "CC0"
+  }
+}

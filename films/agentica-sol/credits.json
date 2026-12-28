@@ -1,0 +1,50 @@
+{
+ "assets": {
+  "title": "agentica light theme controls with staged text",
+  "by": "agentica, supplied frontend",
+  "page": "../product/frontend/src",
+  "licence": "Supplied for this film",
+  "files": [
+   "app.css",
+   "components/ContactPill.tsx",
+   "components/Composer.tsx",
+   "components/Icons.tsx",
+   "components/Thread.tsx",
+   "components/Message.tsx"
+  ]
+ },
+ "assets/controls": {
+  "title": "Inter Variable, supplied with agentica",
+  "by": "Rasmus Andersson and contributors",
+  "page": "../product/frontend/node_modules/@fontsource-variable/inter",
+  "licence": "SIL OFL 1.1"
+ },
+ "film.ts#logo": {
+  "title": "agentica mark",
+  "by": "agentica",
+  "page": "../product/frontend/public/favicon.svg",
+  "licence": "Supplied for this film"
+ },
+ "film.ts#art": {
+  "title": "Orbit sleeve, label, vinyl, copy and chat",
+  "by": "Sol",
+  "licence": "Original work for this film"
+ },
+ "film.ts#type": {
+  "title": "Host Grotesk, Newsreader Italic, Archivo",
+  "page": "assets/fonts.json",
+  "licence": "SIL OFL 1.1"
+ },
+ "audio/music.wav": {
+  "title": "Orbit",
+  "by": "Generated locally using Stable Audio in the project engine",
+  "page": "sound.json",
+  "licence": "Local model terms apply"
+ },
+ "audio/effects": {
+  "title": "SFX Kit",
+  "by": "Wyzowl",
+  "licence": "CC0-1.0",
+  "page": "https://github.com/wyzowl/sfx-kit"
+ }
+}

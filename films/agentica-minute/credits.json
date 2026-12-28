@@ -1,0 +1,115 @@
+{
+  "assets/*.png": {
+    "title": "agentica controls, messages and receipts",
+    "by": "agentica",
+    "licence": "Product supplied for this film",
+    "source": "product/frontend/src/components",
+    "components": [
+      "Composer",
+      "ContactPill",
+      "QuestionCard",
+      "ApprovalCard",
+      "Transcript"
+    ],
+    "treatment": "Isolated React components with staged props and local fonts. Dark and light themes. Motion authored in film.ts."
+  },
+  "mark": {
+    "title": "agentica mark",
+    "source": "product/frontend/public/favicon.svg",
+    "licence": "Product supplied for this film",
+    "treatment": "Animated geometry, lettered name in Zalando Sans."
+  },
+  "ocean": {
+    "title": "Dawn patrol",
+    "source": "film.ts",
+    "licence": "Original work for this film",
+    "treatment": "Procedural water, sky, stars, moon and light."
+  },
+  "assets/swell.wav": {
+    "title": "Shore wash",
+    "source": "Stereo filtered noise with independent envelopes",
+    "licence": "Original sound design for this film"
+  },
+  "audio/music.wav": {
+    "title": "Dawn patrol",
+    "source": "Local Stable Audio 3 Medium q8_0, seed 7021, sound.json",
+    "licence": "Original generation. Model under Stability AI Community License.",
+    "page": "https://huggingface.co/audio-cpp/audio.cpp-gguf/tree/d10b30545a7488e023baf7e34833c26a431734d7/Stable-Audio-3-Medium-GGUF"
+  },
+  "effects": {
+    "title": "SFX Kit",
+    "by": "Wyzowl",
+    "licence": "CC0 1.0",
+    "page": "https://github.com/wyzowl/sfx-kit/tree/92780e7ab0cdfb557497a988089c47f46e8c7412",
+    "sounds": [
+      "boom-hit-soft",
+      "click-button-firm",
+      "click-button-medium",
+      "click-clip-soft",
+      "click-mouse-firm",
+      "click-mouse-soft",
+      "click-toggle-on-medium",
+      "foley-fabric-slide",
+      "impact-deep-firm",
+      "impact-heavy-soft",
+      "keyboard-letter-firm",
+      "keyboard-letter-soft",
+      "keyboard-return-medium",
+      "keyboard-space-soft",
+      "mechanical-switch-light",
+      "notification-attention-soft",
+      "notification-message-in-clear",
+      "notification-message-in-soft",
+      "notification-message-out-soft",
+      "notification-success-pluck",
+      "pop-large-in",
+      "pop-medium-bubble",
+      "pop-medium-in",
+      "pop-small-bubble",
+      "pop-small-in",
+      "reverse-whoosh-long-soft",
+      "reverse-whoosh-long-strong",
+      "reverse-whoosh-short-soft",
+      "shimmer-short-soft",
+      "swipe-fast-firm",
+      "swipe-fast-soft",
+      "swipe-medium-soft",
+      "swipe-slow-firm",
+      "swipe-slow-soft",
+      "swish-medium",
+      "swish-soft",
+      "transform-morph",
+      "transform-shrink",
+      "whoosh-fast-medium",
+      "whoosh-fast-soft",
+      "whoosh-medium-soft",
+      "whoosh-slow-medium"
+    ]
+  },
+  "fonts": [
+    {
+      "title": "Zalando Sans",
+      "by": "Jakob Ekelund, KH Type, Zalando",
+      "licence": "SIL OFL 1.1",
+      "page": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/zalandosans/ZalandoSans[wdth,wght].ttf"
+    },
+    {
+      "title": "Big Shoulders",
+      "by": "Patric King",
+      "licence": "SIL OFL 1.1",
+      "page": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/bigshoulders/BigShoulders[opsz,wght].ttf"
+    },
+    {
+      "title": "Libre Caslon Condensed Italic",
+      "by": "Pablo Impallari, Rodrigo Fuenzalida, Ertekin Erdin",
+      "licence": "SIL OFL 1.1",
+      "page": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/librecasloncondensed/LibreCaslonCondensed-Italic[wght].ttf"
+    },
+    {
+      "title": "Inter Variable",
+      "by": "The Inter Project Authors",
+      "licence": "SIL OFL 1.1",
+      "source": "@fontsource-variable/inter in the supplied frontend"
+    }
+  ]
+}

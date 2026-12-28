@@ -1,0 +1,7 @@
+Direct a 60 second launch for wrendesk. Keep the brand lowercase. Show the difference a good answer makes when a customer arrives after hours. Give the owner and the visitor a reason to appear in the same story. Invent the business, customer, question and setting.
+
+Use ../wrendesk/src/dashboard. Inspect HelperKnowledge, HelperAppearance, WidgetPreview and the controls behind them. Stage the setup and customer view with fictional content. A detail the owner provides should matter in the visitor's answer. Leave the real account untouched.
+
+Treat each interaction as a small performance. Aim the pointer, make contact, let the real control react, and choose when to leave. Let the listener's attention move between words, a precise UI detail and the world beyond the website. Find different ways to make those changes happen.
+
+Check the pointer tip at full scale and the answer on a phone. Inspect any invented object from the closest angle the viewer sees. If its silhouette, material or attachment looks wrong, simplify the shot or improve the object. Keep the movement that made it worth including.

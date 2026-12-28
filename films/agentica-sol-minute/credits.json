@@ -1,0 +1,308 @@
+{
+  "ofl/geistmono/GeistMono[wght].ttf": {
+    "title": "Geist Mono",
+    "by": "Andrés Briganti, Mateo Zaragoza, Guillermo Rauch, Evil Rabbit, José Rago, Facundo Santana",
+    "licence": "SIL Open Font License 1.1",
+    "page": "assets/fonts.json"
+  },
+  "ofl/newsreader/Newsreader-Italic[opsz,wght].ttf": {
+    "title": "Newsreader Italic",
+    "by": "Production Type",
+    "licence": "SIL Open Font License 1.1",
+    "page": "assets/fonts.json"
+  },
+  "fonts/launchsans500.ttf": {
+    "title": "Launch Sans 500",
+    "by": "Mona Sans Project Authors, Leonxlnx",
+    "licence": "SIL Open Font License 1.1",
+    "page": "assets/fonts.json"
+  },
+  "assets/0.webp": {
+    "title": "Procedural flower 0",
+    "by": "Sol",
+    "licence": "Original artwork made for Blue at Seven",
+    "page": "film.ts"
+  },
+  "assets/1.webp": {
+    "title": "Procedural flower 1",
+    "by": "Sol",
+    "licence": "Original artwork made for Blue at Seven",
+    "page": "film.ts"
+  },
+  "assets/2.webp": {
+    "title": "Procedural flower 2",
+    "by": "Sol",
+    "licence": "Original artwork made for Blue at Seven",
+    "page": "film.ts"
+  },
+  "assets/3.webp": {
+    "title": "Procedural flower 3",
+    "by": "Sol",
+    "licence": "Original artwork made for Blue at Seven",
+    "page": "film.ts"
+  },
+  "assets/4.webp": {
+    "title": "Procedural flower 4",
+    "by": "Sol",
+    "licence": "Original artwork made for Blue at Seven",
+    "page": "film.ts"
+  },
+  "assets/5.webp": {
+    "title": "Procedural flower 5",
+    "by": "Sol",
+    "licence": "Original artwork made for Blue at Seven",
+    "page": "film.ts"
+  },
+  "assets/6.webp": {
+    "title": "Procedural flower 6",
+    "by": "Sol",
+    "licence": "Original artwork made for Blue at Seven",
+    "page": "film.ts"
+  },
+  "assets/7.webp": {
+    "title": "Procedural flower 7",
+    "by": "Sol",
+    "licence": "Original artwork made for Blue at Seven",
+    "page": "film.ts"
+  },
+  "assets/8.webp": {
+    "title": "Procedural flower 8",
+    "by": "Sol",
+    "licence": "Original artwork made for Blue at Seven",
+    "page": "film.ts"
+  },
+  "assets/answer.png": {
+    "title": "agentica frontend, answer",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/booked.png": {
+    "title": "agentica frontend, booked",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/code.png": {
+    "title": "agentica frontend, code",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/color.png": {
+    "title": "agentica frontend, color",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/daily.png": {
+    "title": "agentica frontend, daily",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/desktop.png": {
+    "title": "agentica frontend, desktop",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/draw.png": {
+    "title": "agentica frontend, draw",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/empty.png": {
+    "title": "agentica frontend, empty",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/first.png": {
+    "title": "agentica frontend, first",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/lots.png": {
+    "title": "agentica frontend, lots",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/mobile.png": {
+    "title": "agentica frontend, mobile",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/more.png": {
+    "title": "agentica frontend, more",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/output.png": {
+    "title": "agentica frontend, output",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/panel.png": {
+    "title": "agentica frontend, panel",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/phone.png": {
+    "title": "agentica frontend, phone",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/question.png": {
+    "title": "agentica frontend, question",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/receipt.png": {
+    "title": "agentica frontend, receipt",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/repeat.png": {
+    "title": "agentica frontend, repeat",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/request.png": {
+    "title": "agentica frontend, request",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/result.png": {
+    "title": "agentica frontend, result",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/selected.png": {
+    "title": "agentica frontend, selected",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/settings.png": {
+    "title": "agentica frontend, settings",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/shade.png": {
+    "title": "agentica frontend, shade",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/stop.png": {
+    "title": "agentica frontend, stop",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/waiting.png": {
+    "title": "agentica frontend, waiting",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/working.png": {
+    "title": "agentica frontend, working",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "assets/yes.png": {
+    "title": "agentica frontend, yes",
+    "by": "agentica",
+    "licence": "Supplied project material for this launch. Fictional local conversation and artwork.",
+    "page": "../product/frontend"
+  },
+  "desktop/icon.svg": {
+    "title": "agentica mark",
+    "by": "agentica",
+    "licence": "Supplied project identity for this launch",
+    "page": "../product/desktop/icon.svg"
+  },
+  "audio/music.wav": {
+    "title": "Blue at Seven",
+    "by": "Original generation through film music, seed 317193",
+    "licence": "Stable Audio 3 Medium, Stability AI Community License. Project licence notes in DECISIONS.md.",
+    "page": "sound.json"
+  },
+  "effects": {
+    "title": "SFX Kit",
+    "by": "Wyzowl",
+    "licence": "CC0 1.0 Universal",
+    "page": "https://github.com/wyzowl/sfx-kit",
+    "sounds": [
+      "click-button-firm",
+      "click-clip-soft",
+      "click-mouse-firm",
+      "click-tap-soft",
+      "click-toggle-soft",
+      "data-number-land",
+      "digital-process-subtle",
+      "digital-scan-subtle",
+      "foley-card-slide",
+      "foley-fabric-slide",
+      "foley-fabric-touch",
+      "foley-glass-slide",
+      "foley-glass-touch",
+      "foley-paper-slide",
+      "impact-deep-soft",
+      "impact-light-soft",
+      "keyboard-letter-soft",
+      "mechanical-latch-light",
+      "mechanical-shutter-heavy",
+      "mechanical-shutter-light",
+      "mechanical-switch-light",
+      "move-zoom-in",
+      "move-zoom-out",
+      "notification-alert-soft",
+      "notification-message-in-clear",
+      "notification-message-in-soft",
+      "notification-message-out-soft",
+      "notification-success-soft",
+      "pop-medium-bubble",
+      "pop-medium-in",
+      "pop-small-bubble",
+      "pop-small-in",
+      "shimmer-medium-soft",
+      "shimmer-short-bright",
+      "sting-minimal-short",
+      "swipe-fast-firm",
+      "swipe-fast-soft",
+      "swipe-medium-soft",
+      "swish-medium",
+      "time-clock-fast",
+      "tone-ding-high",
+      "transform-shrink",
+      "whoosh-fast-medium",
+      "whoosh-fast-soft",
+      "writing-marker-tick",
+      "writing-pen-tick"
+    ]
+  },
+  "agentica frontend text": {
+    "title": "Inter Variable",
+    "by": "The Inter Project Authors",
+    "licence": "SIL Open Font License 1.1",
+    "page": "../product/frontend"
+  }
+}

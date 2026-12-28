@@ -1,0 +1,7 @@
+Make a 15 second launch for wrendesk. Keep the name lowercase. The viewer owns a website. Show them how a choice they make changes the helper a customer actually meets.
+
+Inspect the product's Appearance controls and the customer widget in ../wrendesk/src/dashboard. Use approved clean captures or isolated components with invented data. Choose a fictional business with a question a real shopper might ask. No account changes, real messages or private customer details.
+
+Put particular care into the first transition. As the view changes from owner to visitor, can the viewer recognize their choice before they have to read an explanation? Carry the brand into the world of the website. Pick the business, visual device, typography and sound yourself.
+
+Check the opening with the titles hidden. Inspect the edge of the active control and the first frame where its effect becomes visible. Give the visitor a useful answer.

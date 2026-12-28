@@ -1,0 +1,7 @@
+Introduce Riffle in 15.5 seconds. Give someone a reason to ask a question when their connection disappears. Make the answer useful on its own. Show where it came from and what the person can control about how the model thinks.
+
+Read ../mobile-app-test/riffle/src. Inspect Chat, Composer, Effort and the theme. Use the real mark, material, labels and behavior of the control. Assume a model has already been downloaded. Use a fictional conversation and make no claim about generation speed.
+
+Stay close enough to recognize the product. Let something small in it earn the whole frame. Give the answer a different presence from the question. Choose the setting, language, framing, typography and rhythm.
+
+Watch without sound. Is the connection gone before the useful thing happens? Check the effort stops against the actual control and inspect the phone layout at reading size.

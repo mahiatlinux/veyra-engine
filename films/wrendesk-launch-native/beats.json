@@ -1,0 +1,336 @@
+{
+ "title": "wrendesk | First light",
+ "duration": 60,
+ "fps": 60,
+ "beats": [
+  {
+   "name": "Last light",
+   "from": 0,
+   "to": 1.7,
+   "idea": "Find the hour over black water.",
+   "words": "11:47 pm",
+   "focus": [
+    "clock"
+   ],
+   "carries": [],
+   "still": "stills/1.png",
+   "at": 0.93
+  },
+  {
+   "name": "Night swimmer",
+   "from": 1.7,
+   "to": 4.45,
+   "idea": "A board slices through the question.",
+   "words": "Can I surf before work?",
+   "focus": [
+    "surf",
+    "work"
+   ],
+   "carries": [
+    "sea",
+    "longboard"
+   ],
+   "still": "stills/2.png",
+   "at": 3.63
+  },
+  {
+   "name": "Closed",
+   "from": 4.45,
+   "to": 7.23,
+   "idea": "The sign goes dark. One wing still catches the light.",
+   "words": "Shop closed. Site awake.",
+   "focus": [
+    "closed",
+    "awake"
+   ],
+   "carries": [
+    "sea",
+    "wing"
+   ],
+   "still": "stills/3.png",
+   "at": 5.18
+  },
+  {
+   "name": "Meet wrendesk",
+   "from": 7.23,
+   "to": 9.03,
+   "idea": "Follow the bird into the product name.",
+   "words": "wrendesk. An AI helper for your site.",
+   "focus": [
+    "brand",
+    "helper"
+   ],
+   "carries": [
+    "wing"
+   ],
+   "still": "stills/4.png",
+   "at": 8.11
+  },
+  {
+   "name": "The address",
+   "from": 9.03,
+   "to": 11.68,
+   "idea": "Follow a domain from the site field to the primary action.",
+   "words": "Read my site",
+   "focus": [
+    "domain",
+    "read"
+   ],
+   "carries": [
+    "address"
+   ],
+   "still": "stills/5.png",
+   "at": 10.38
+  },
+  {
+   "name": "Pick",
+   "from": 11.68,
+   "to": 15.39,
+   "idea": "Six found. Omit the archive. Learn the other five.",
+   "words": "Pick what it learns",
+   "focus": [
+    "found",
+    "archive",
+    "learn"
+   ],
+   "carries": [
+    "read",
+    "total"
+   ],
+   "still": "stills/6.png",
+   "at": 14.54
+  },
+  {
+   "name": "Beyond the site",
+   "from": 15.39,
+   "to": 18.03,
+   "idea": "Bring in a detail beyond the public pages.",
+   "words": "Missing a detail? Write a note",
+   "focus": [
+    "missing",
+    "tabs"
+   ],
+   "carries": [
+    "missing"
+   ],
+   "still": "stills/7.png",
+   "at": 16.04
+  },
+  {
+   "name": "The lesson",
+   "from": 18.03,
+   "to": 21.8,
+   "idea": "Set a place and a time. Commit the note.",
+   "words": "First lesson at North Pier at 6 am. Back by 8.",
+   "focus": [
+    "lesson",
+    "add"
+   ],
+   "carries": [
+    "tabs",
+    "paper"
+   ],
+   "still": "stills/8.png",
+   "at": 20.35
+  },
+  {
+   "name": "Before dawn",
+   "from": 21.8,
+   "to": 23.56,
+   "idea": "The hour climbs out of the note.",
+   "words": "6 am",
+   "focus": [
+    "six"
+   ],
+   "carries": [
+    "six",
+    "add"
+   ],
+   "still": "stills/9.png",
+   "at": 22.69
+  },
+  {
+   "name": "A name",
+   "from": 23.56,
+   "to": 26.55,
+   "idea": "Introduce the instructor’s helper.",
+   "words": "Hi, I’m Reef. Ready to surf?",
+   "focus": [
+    "name",
+    "opening"
+   ],
+   "carries": [
+    "identity"
+   ],
+   "still": "stills/10.png",
+   "at": 26.07
+  },
+  {
+   "name": "A voice",
+   "from": 26.55,
+   "to": 30.8,
+   "idea": "Send the chosen tone out into the water on the drop.",
+   "words": "How it sounds. Playful",
+   "focus": [
+    "tone",
+    "playful"
+   ],
+   "carries": [
+    "tone"
+   ],
+   "still": "stills/11.png",
+   "at": 29.38
+  },
+  {
+   "name": "Embed",
+   "from": 30.8,
+   "to": 34.48,
+   "idea": "Copy the script into the site. Publish.",
+   "words": "Your code. Before </body>. Publish",
+   "focus": [
+    "copy",
+    "body",
+    "publish"
+   ],
+   "carries": [
+    "code"
+   ],
+   "still": "stills/12.png",
+   "at": 31.81
+  },
+  {
+   "name": "Published",
+   "from": 34.48,
+   "to": 36.27,
+   "idea": "The tick comes loose from the published state.",
+   "words": "Reef is live",
+   "focus": [
+    "live"
+   ],
+   "carries": [
+    "published"
+   ],
+   "still": "stills/13.png",
+   "at": 35.44
+  },
+  {
+   "name": "Sunset",
+   "from": 36.27,
+   "to": 39.99,
+   "idea": "Drag the hue control. Pick Sunset for the beach.",
+   "words": "Sunset",
+   "focus": [
+    "wheel",
+    "sunset"
+   ],
+   "carries": [
+    "wheel"
+   ],
+   "still": "stills/14.png",
+   "at": 37.62
+  },
+  {
+   "name": "Daybreak",
+   "from": 39.99,
+   "to": 43.57,
+   "idea": "The selected colour lights up the launcher on the site.",
+   "words": "Daybreak Surf School. Ask",
+   "focus": [
+    "daybreak",
+    "ask"
+   ],
+   "carries": [
+    "sun",
+    "sea"
+   ],
+   "still": "stills/15.png",
+   "at": 41.28
+  },
+  {
+   "name": "Reef",
+   "from": 43.57,
+   "to": 47.23,
+   "idea": "Catch Reef’s opening and type the visitor’s question.",
+   "words": "Can I surf before work?",
+   "focus": [
+    "hello",
+    "draft",
+    "send"
+   ],
+   "carries": [
+    "panel"
+   ],
+   "still": "stills/16.png",
+   "at": 44.28
+  },
+  {
+   "name": "Up",
+   "from": 47.23,
+   "to": 49.04,
+   "idea": "Ride the message up. Dots surface underneath.",
+   "words": "Can I surf before work?",
+   "focus": [
+    "bubble",
+    "dots"
+   ],
+   "carries": [
+    "panel",
+    "send"
+   ],
+   "still": "stills/17.png",
+   "at": 48.53
+  },
+  {
+   "name": "First answer",
+   "from": 49.04,
+   "to": 51.6,
+   "idea": "The note comes back in Reef’s words.",
+   "words": "Yes! North Pier at 6 am. Back by 8.",
+   "focus": [
+    "reply"
+   ],
+   "carries": [
+    "panel",
+    "dots"
+   ],
+   "still": "stills/18.png",
+   "at": 50.45
+  },
+  {
+   "name": "First light",
+   "from": 51.6,
+   "to": 55.79,
+   "idea": "Run the board through the answer and into daylight.",
+   "words": "See you at six.",
+   "focus": [
+    "meet",
+    "dawn"
+   ],
+   "carries": [
+    "sea",
+    "dawn"
+   ],
+   "still": "stills/19.png",
+   "at": 54.13
+  },
+  {
+   "name": "Signature",
+   "from": 55.79,
+   "to": 60,
+   "idea": "Clear a place for the bird and the address.",
+   "words": "wrendesk. wrendesk.com",
+   "focus": [
+    "wordmark",
+    "url"
+   ],
+   "carries": [
+    "bird",
+    "sea"
+   ],
+   "hold": true,
+   "still": "stills/20.png",
+   "at": 58.24
+  }
+ ],
+ "cuts": []
+}

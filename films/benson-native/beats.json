@@ -1,0 +1,286 @@
+{
+  "beats": [
+    {
+      "name": "Wake",
+      "from": 0,
+      "to": 1.42,
+      "idea": "Back away from the moving voice rings until the bar resolves.",
+      "words": "Benson,",
+      "focus": [
+        "mark",
+        "wake"
+      ],
+      "carries": []
+    },
+    {
+      "name": "Locate",
+      "from": 1.42,
+      "to": 3.53,
+      "idea": "A request pulls the NASA page into view. Aim at the menu.",
+      "words": "find Saturn.",
+      "focus": [
+        "planet",
+        "pill"
+      ],
+      "carries": [
+        "pill"
+      ]
+    },
+    {
+      "name": "Choose",
+      "from": 3.53,
+      "to": 5.29,
+      "idea": "Track the pointer past Earth and Jupiter to Saturn.",
+      "words": "",
+      "focus": [
+        "agent",
+        "all"
+      ],
+      "carries": [
+        "planets",
+        "agent"
+      ]
+    },
+    {
+      "name": "Question",
+      "from": 5.29,
+      "to": 7.16,
+      "idea": "Look from the rings to Facts while the question is still in flight.",
+      "words": "How thick are those rings?",
+      "focus": [
+        "thick",
+        "saturn"
+      ],
+      "carries": [
+        "saturn"
+      ]
+    },
+    {
+      "name": "Read",
+      "from": 7.16,
+      "to": 10.59,
+      "idea": "Follow the next click into the article and mark the line that answers it.",
+      "words": "",
+      "focus": [
+        "rings",
+        "detail"
+      ],
+      "carries": []
+    },
+    {
+      "name": "Answer",
+      "from": 10.59,
+      "to": 12.35,
+      "idea": "Benson pulls a measurement out of the page.",
+      "words": "About 10 meters thick.",
+      "focus": [
+        "answer"
+      ],
+      "carries": [
+        "pill",
+        "detail"
+      ]
+    },
+    {
+      "name": "Across",
+      "from": 12.35,
+      "to": 14.12,
+      "idea": "The reply stays ahead of the first corner of the notebook.",
+      "words": "Add that to my notes.",
+      "focus": [
+        "notes",
+        "answer"
+      ],
+      "carries": [
+        "answer"
+      ]
+    },
+    {
+      "name": "Write",
+      "from": 14.12,
+      "to": 17.23,
+      "idea": "Click into the open editor and follow each word into the note.",
+      "words": "The main rings are only about 10 meters thick.",
+      "focus": [
+        "written",
+        "caret"
+      ],
+      "carries": [
+        "notebook"
+      ]
+    },
+    {
+      "name": "Teach",
+      "from": 17.23,
+      "to": 19.41,
+      "idea": "Turn a selected phrase into a question for the guide.",
+      "words": "Show me how to highlight it.",
+      "focus": [
+        "teach",
+        "high"
+      ],
+      "carries": [
+        "notebook"
+      ]
+    },
+    {
+      "name": "Point",
+      "from": 19.41,
+      "to": 21.18,
+      "idea": "The user takes the pointer. Follow the first badge to the pen.",
+      "words": "Open Highlight",
+      "focus": [
+        "step1",
+        "person"
+      ],
+      "carries": [
+        "notebook"
+      ]
+    },
+    {
+      "name": "Shade",
+      "from": 21.18,
+      "to": 22.94,
+      "idea": "Find yellow inside the palette.",
+      "words": "Choose yellow",
+      "focus": [
+        "step2",
+        "palette"
+      ],
+      "carries": [
+        "person",
+        "notebook"
+      ]
+    },
+    {
+      "name": "Result",
+      "from": 22.94,
+      "to": 24.71,
+      "idea": "Return to the new yellow passage and see the guide complete.",
+      "words": "All guide steps complete.",
+      "focus": [
+        "yellow",
+        "finished"
+      ],
+      "carries": [
+        "notebook"
+      ]
+    },
+    {
+      "name": "Invite",
+      "from": 24.71,
+      "to": 26.47,
+      "idea": "The highlighter opens a band of blue for a new request.",
+      "words": "Invite Sam to stargaze.",
+      "focus": [
+        "invite",
+        "stars"
+      ],
+      "carries": [
+        "pill"
+      ]
+    },
+    {
+      "name": "Compose",
+      "from": 26.47,
+      "to": 28.23,
+      "idea": "Open Messages and type to Sam.",
+      "words": "Stargazing at 8?",
+      "focus": [
+        "message"
+      ],
+      "carries": [
+        "pill"
+      ]
+    },
+    {
+      "name": "Permission",
+      "from": 28.23,
+      "to": 30,
+      "idea": "Benson turns amber and holds the draft for review.",
+      "words": "How does that look?",
+      "focus": [
+        "question"
+      ],
+      "carries": [
+        "pill"
+      ]
+    },
+    {
+      "name": "Edit",
+      "from": 30,
+      "to": 31.76,
+      "idea": "Say a new time and see the draft change.",
+      "words": "Make it nine.",
+      "focus": [
+        "nine",
+        "message"
+      ],
+      "carries": [
+        "pill"
+      ]
+    },
+    {
+      "name": "Check",
+      "from": 31.76,
+      "to": 33.53,
+      "idea": "See the revised draft and the request for approval together.",
+      "words": "Stargazing at 9?",
+      "focus": [
+        "revised"
+      ],
+      "carries": [
+        "pill"
+      ]
+    },
+    {
+      "name": "Control",
+      "from": 33.53,
+      "to": 35.29,
+      "idea": "Keep Send untouched as the decision goes back to the speaker.",
+      "words": "You decide when to send.",
+      "focus": [
+        "decide",
+        "send"
+      ],
+      "carries": [
+        "revised"
+      ]
+    },
+    {
+      "name": "Source",
+      "from": 35.29,
+      "to": 37.06,
+      "idea": "The real README supplies the three platforms and the app icon.",
+      "words": "Open source.",
+      "focus": [
+        "source",
+        "open"
+      ],
+      "carries": [
+        "source"
+      ]
+    },
+    {
+      "name": "Home",
+      "from": 37.06,
+      "to": 40,
+      "idea": "Lift the mark from the README. End where the voice began.",
+      "words": "Benson     usebenson.com",
+      "focus": [
+        "icon",
+        "name",
+        "url"
+      ],
+      "carries": [
+        "icon"
+      ],
+      "hold": true
+    }
+  ],
+  "cuts": [
+    4.8,
+    7.16,
+    8.52
+  ]
+}

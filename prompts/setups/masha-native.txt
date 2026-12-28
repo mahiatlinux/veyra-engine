@@ -1,0 +1,7 @@
+Give Masha 15 seconds to show a lifter why this set matters. Find the moment they realize they went past last week's mark. Keep the numbers plausible and the change easy to see in a single watch.
+
+Use ../masha/src. Inspect app/workout.tsx, components/SetRow.tsx and lib/session.ts. Stage the interaction with fictional history. Preserve the Android spacing, controls, units and feedback. Think about what a thumb actually does and how little of the screen we need to see.
+
+Let the effort of the lift influence the movement. Find a way for the type to carry that weight, then change the rhythm when the result registers. Decide which part of the gym belongs outside the phone. Choose the exercise, visual idea, composition and sound.
+
+Run the press at full speed and then frame by frame. Can a viewer catch both the previous value and the new one? Does the motion resolve exactly when Masha records it?

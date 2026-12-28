@@ -1,0 +1,17 @@
+[
+  {"name":"Break","from":0,"to":3.75,"idea":"A question clears the horizon. Its last two words arrive by message.","words":"What if the surf texted you?","focus":["what","surf-type","texted"],"carries":[]},
+  {"name":"Contact","from":3.75,"to":7.5,"idea":"That message closes around three dots. The name appears beside them.","words":"agentica. Your personal agent","focus":["brand","line"],"carries":["icon"]},
+  {"name":"Piha","from":7.5,"to":11.25,"idea":"Start beside the caret. Follow the line to the arrow.","words":"Check the surf at Piha every morning.","focus":["surf","hover"],"carries":["blank"]},
+  {"name":"Read","from":11.25,"to":13.13,"idea":"The field becomes a sent message. Push in on the receipt.","words":"Delivered. Read 10:14 PM","focus":["start","read"],"carries":["surf"]},
+  {"name":"Pick six","from":13.13,"to":17.82,"idea":"Travel down the question to six, then Send.","words":"What time should I check? 6:00 AM","focus":["poll","voted","submit"],"carries":["start"]},
+  {"name":"Addendum","from":17.82,"to":22.51,"idea":"The selected blue control leads to a working contact and another input.","words":"Working. Check my calendar too.","focus":["working","calendar","add"],"carries":["submit"]},
+  {"name":"First meeting","from":22.51,"to":26.26,"idea":"A second reply while still at work. Focus moves up to the change of status.","words":"I’ll add your first meeting. Needs your okay","focus":["agree","okay"],"carries":["add","working"]},
+  {"name":"Permission","from":26.26,"to":30.01,"idea":"The new schedule needs consent. Drop to the Allow button and watch the card close.","words":"Schedule. create Piha surf report. every day at 6am. Allow. Allowed","focus":["schedule","permit","allowed"],"carries":["okay"]},
+  {"name":"Sign off","from":30.01,"to":32.83,"idea":"One last message before sleep. The words rise to make room for a moon.","words":"Every morning at 6. Sleep well.","focus":["sleep"],"carries":["allowed"]},
+  {"name":"Night watch","from":32.83,"to":39.39,"idea":"The stars turn. The clock spins forward to six.","words":"10:14 PM to 6:00 AM","focus":["hours","minutes"],"carries":["moon"]},
+  {"name":"Today","from":39.39,"to":41.27,"idea":"The clock contracts into a real timestamp. The thread has changed to day.","words":"Today 6:00 AM","focus":["stamp"],"carries":["hours","minutes"]},
+  {"name":"Report","from":41.27,"to":46.89,"idea":"The forecast arrives in three parts. The meeting sets a limit.","words":"Piha’s clean. 3 ft. Light offshore. First meeting at 9:30.","focus":["answer","forecast","meeting"],"carries":["stamp"]},
+  {"name":"Arithmetic","from":46.89,"to":51.58,"idea":"Ask the question that matters. Take the drive out of the morning.","words":"How long can I surf? 90 minutes there and back.","focus":["time","length","drive"],"carries":["meeting"]},
+  {"name":"Time in the water","from":51.58,"to":56.27,"idea":"The reply leaves the message and rises from the sea.","words":"Two hours in the water.","focus":["water","freedom","salt"],"carries":["drive"]},
+  {"name":"Dawn","from":56.27,"to":60,"idea":"The sun becomes the middle dot. Hold the name as the music lets go.","words":"agentica","focus":["signature"],"carries":["sky","tide"],"hold":true}
+]

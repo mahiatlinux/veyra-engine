@@ -1,0 +1,7 @@
+Direct a 15 second Riffle showcase. Lead with launch-hype and blend in showcase. Make one real interaction feel unusually satisfying. Keep the question, the control and the resulting answer legible even when the rest of the picture moves fast.
+
+Inspect ../mobile-app-test/riffle/src/components, especially Chat, Composer and Effort. Work from the shipped Android styling and mark. Stage a new exchange with a model available offline. Check the control's settings against the code. Preserve the app's lowercase display name.
+
+Decide what an edit to that control feels like. How could its travel affect the words, the space around the phone or the sound? Let the answer get its own rhythm. You choose the task and the look.
+
+Check the contact, the selected value and the reply in order. Follow the finger through the closest crop and into portrait. The viewer should know which change they just made.

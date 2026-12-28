@@ -1,0 +1,159 @@
+{
+  "duration": 15,
+  "fps": 60,
+  "beats": [
+    {
+      "name": "Blackout",
+      "from": 0,
+      "to": 1.56,
+      "idea": "Drop the last bars of reception into the phone.",
+      "words": "No signal?",
+      "focus": [
+        "question",
+        "bars"
+      ],
+      "carries": []
+    },
+    {
+      "name": "Forecast",
+      "from": 1.56,
+      "to": 2.69,
+      "idea": "Chase the real rain suggestion past the split mark.",
+      "words": "Write a haiku about rain",
+      "focus": [
+        "idea",
+        "homeMark"
+      ],
+      "carries": [
+        "phone"
+      ]
+    },
+    {
+      "name": "Draft",
+      "from": 2.69,
+      "to": 4.25,
+      "idea": "The suggestion slips into the open composer. Press the model name.",
+      "words": "Smart Instant",
+      "focus": [
+        "draft",
+        "smartName"
+      ],
+      "carries": [
+        "idea"
+      ]
+    },
+    {
+      "name": "Dial",
+      "from": 4.25,
+      "to": 5.91,
+      "idea": "Lift the tuner free of the display and drag through all six stops.",
+      "words": "Think harder.",
+      "focus": [
+        "think",
+        "thumb",
+        "level"
+      ],
+      "carries": [
+        "phone"
+      ]
+    },
+    {
+      "name": "Upstroke",
+      "from": 5.91,
+      "to": 7.16,
+      "idea": "Catch the change back in the composer. Send the line up the screen.",
+      "words": "Smart Max",
+      "focus": [
+        "send"
+      ],
+      "carries": [
+        "rail"
+      ]
+    },
+    {
+      "name": "Meter",
+      "from": 7.16,
+      "to": 9.85,
+      "idea": "A haiku streams in on the offbeats.",
+      "words": "Rain taps on the glass. The city turns into drums. My shoes join the band.",
+      "focus": [
+        "bubble",
+        "poem"
+      ],
+      "carries": [
+        "bubble",
+        "phone"
+      ]
+    },
+    {
+      "name": "Copy",
+      "from": 9.85,
+      "to": 10.74,
+      "idea": "One touch puts the verse on the clipboard.",
+      "words": "",
+      "focus": [
+        "check"
+      ],
+      "carries": [
+        "phone"
+      ]
+    },
+    {
+      "name": "Local",
+      "from": 10.74,
+      "to": 12.31,
+      "idea": "Back out to the whole handset between two words.",
+      "words": "AI chat.",
+      "focus": [
+        "phone",
+        "ai",
+        "chat"
+      ],
+      "carries": [
+        "phone"
+      ]
+    },
+    {
+      "name": "Here",
+      "from": 12.31,
+      "to": 13.48,
+      "idea": "The phone folds into punctuation.",
+      "words": "All on your phone.",
+      "focus": [
+        "allOn",
+        "yourPhone"
+      ],
+      "carries": [
+        "phone"
+      ]
+    },
+    {
+      "name": "Split",
+      "from": 13.48,
+      "to": 15,
+      "idea": "One drop shears into the native mark.",
+      "words": "riffle",
+      "focus": [
+        "signature",
+        "wordmark"
+      ],
+      "carries": [
+        "period"
+      ],
+      "hold": true
+    }
+  ],
+  "stills": [
+    0.46,
+    1.83,
+    3.47,
+    5.59,
+    6.58,
+    9.57,
+    10.23,
+    11.48,
+    12.84,
+    14.13
+  ],
+  "cuts": []
+}

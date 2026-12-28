@@ -1,0 +1,7 @@
+Direct a 40 second, hyper-paced demo of Benson. One Native director. Someone who has never seen it should understand what they can ask for, what changes on their computer and when control returns to them. Show different abilities at work. Find a reason for a person to keep asking.
+
+The checkout is ../benson. Read README.md, docs/guide.md, docs/hud-states.png and the views in Sources/Jarvis/UI. Do not install or run Benson. Use actual high-resolution public webpages as the setting wherever possible. Capture the states at the scale you need for the closest shot. Rebuild Benson's responses from the source. Use fictional inputs, keep private material out and stop before any external action.
+
+Blend launch-hype with showcase. Let the viewer recognize the real page, then take their eye to the tiny thing that changed. Find room for large, expressive type outside the desktop. Decide what carries the energy across the cut and what deserves a moment of stillness. You choose the task, pages, words, voice, typography and score.
+
+In the proof, can a viewer tell who acted and see what happened? Keep the handoff between person and product clear even at full speed. Record which pages you captured and which actions you staged.

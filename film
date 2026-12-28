@@ -1,0 +1,7 @@
+#!/usr/bin/env node
+try {
+  await import('./tools/cli.ts')
+} catch (error) {
+  console.error(error.message)
+  process.exitCode = 1
+}

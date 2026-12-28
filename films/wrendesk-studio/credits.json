@@ -1,0 +1,135 @@
+{
+  "artwork": [
+    {
+      "file": "assets/storm.png",
+      "source": "Original artwork generated with the built-in imagegen tool for the fictional shop in this film",
+      "prompt": "Horizontal 16:9 editorial 35mm advertising photograph for a severe weather outerwear brand. A stark low-angle close-up documentary portrait of an athletic Black woman mountaineer, 32, zipped inside a vivid alpine vermilion orange technical hooded hardshell in driving wind and rain. All attention on that orange garment. Her hooded head is near 65% of the picture width from the left, in right-facing profile looking up, visible mouth, cheeks and eyelashes glistening with rain, hood framing her face. The structured anorak folds, stitch lines, black toggles and individual rain beads are exceptionally crisp. Her orange shoulder slopes down to the left. Endless storm-grey slate sky, distant blurred dark glacial peaks in mist along the bottom. Nearly empty darker sky on the left third for future copy. Soft directional daylight, cinematic and high contrast, wet highlights against deep blacks, slightly grainy real campaign photography. No lettering, logos, branding, UI, border, watermark or other people."
+    },
+    {
+      "file": "assets/seam.png",
+      "source": "Original artwork generated with the built-in imagegen tool for the fictional shop in this film",
+      "prompt": "Landscape 16:9 photographic macro texture plate for technical outdoor clothing, an extremely close glamorous sculptural detail of volcanic orange-red high performance alpine rain shell nylon fabric soaked in the rain. One fine heat-bonded taped seam runs diagonally from the left lower corner to upper right, fabric falling in tight dark folds almost black in shadow. Bright highlights on hundreds of real round water beads sitting on the incredibly crisp orange micro ripstop texture. Extreme macro. Shallow 100mm macro lens, side lit, high contrast, saturated vermilion, glossy black shadows, centre in focus. A full-bleed, bold and abstract photograph from a luxury sportswear campaign. Fabric fills the entire picture. No person, text, hands, zips, jewelry, logos, brand marks or headings."
+    },
+    {
+      "file": "assets/peak.png",
+      "source": "Original artwork generated with the built-in imagegen tool for the fictional shop in this film",
+      "prompt": "Landscape 16:9 photograph of a soaring jagged black rock pinnacle with snow on its ridges rising at the centre above a sea of mist in the middle of a storm, a thin band of pale daylight illuminating the mountain. Foreground left has dark rock and foreground right drops away. A monochrome atmospheric long-lens alpine landscape, very high contrast slate and black foreground, wispy layered clouds and a delicate nearly white sky. No people or signs of humanity, text, logo, watermark, border or collage. Natural 35mm grain, premium outdoor brand campaign photography."
+    }
+  ],
+  "product": {
+    "source": "User-supplied wrendesk product for this launch film, brand rights reserved",
+    "appearance": "films/wrendesk-hand/recordings/look at 3x",
+    "regions": "Left, top, width and height in pixels. The send arrow takes its colour from the selected swatch.",
+    "crops": [
+      {
+        "file": "assets/avatar.png",
+        "frame": "0004.png",
+        "rect": [
+          3192,
+          702,
+          84,
+          84
+        ]
+      },
+      {
+        "file": "assets/indigo.png",
+        "frame": "0004.png",
+        "rect": [
+          1542,
+          738,
+          1428,
+          312
+        ]
+      },
+      {
+        "file": "assets/sunset.png",
+        "frame": "0010.png",
+        "rect": [
+          1542,
+          738,
+          1428,
+          312
+        ]
+      },
+      {
+        "file": "assets/wren.png",
+        "frame": "0010.png",
+        "rect": [
+          3150,
+          666,
+          864,
+          1464
+        ]
+      }
+    ],
+    "publicSite": "assets/brand.png from films/wrendesk-native/assets/brand.png, the wrendesk.com header at 4x"
+  },
+  "track": {
+    "file": "audio/music.wav",
+    "source": "Original instrumental from the project music command with Stable Audio 3 Medium",
+    "modelLicence": "Stability AI Community License",
+    "seed": 34453
+  },
+  "fonts": [
+    {
+      "family": "Mona Sans",
+      "designer": "The Mona Sans Project Authors",
+      "licence": "SIL OFL 1.1",
+      "notice": "assets/fonts/monasans.OFL.txt"
+    },
+    {
+      "family": "Big Shoulders",
+      "designer": "The Big Shoulders Project Authors",
+      "licence": "SIL OFL 1.1",
+      "notice": "assets/fonts/bigshoulders.OFL.txt"
+    },
+    {
+      "family": "Geist Mono",
+      "designer": "The Geist Project Authors",
+      "licence": "SIL OFL 1.1",
+      "notice": "assets/fonts/geistmono.OFL.txt"
+    },
+    {
+      "family": "Instrument Sans",
+      "designer": "The Instrument Sans Project Authors",
+      "licence": "SIL OFL 1.1",
+      "notice": "assets/fonts/instrumentsans.OFL.txt"
+    }
+  ],
+  "effects": {
+    "source": "Wyzowl SFX Kit",
+    "licence": "CC0 1.0",
+    "page": "https://huggingface.co/datasets/wyzowl/sfx-kit",
+    "ids": [
+      "cinematic-thunder-big",
+      "click-button-firm",
+      "click-hover-medium",
+      "click-mouse-firm",
+      "click-mouse-medium",
+      "click-snap-soft",
+      "data-tick",
+      "foley-card-slide",
+      "foley-fabric-slide",
+      "foley-fabric-touch",
+      "foley-glass-slide",
+      "impact-deep-soft",
+      "impact-light-soft",
+      "keyboard-letter-medium",
+      "keyboard-letter-soft",
+      "keyboard-space-soft",
+      "move-zoom-in",
+      "notification-message-in-clear",
+      "notification-message-out-soft",
+      "reverse-whoosh-short-soft",
+      "sting-airy-short",
+      "swipe-fast-soft",
+      "swipe-medium-soft",
+      "swish-medium",
+      "whoosh-fast-medium",
+      "whoosh-medium-medium",
+      "whoosh-slow-soft",
+      "zip-out-medium",
+      "zip-out-soft"
+    ]
+  }
+}

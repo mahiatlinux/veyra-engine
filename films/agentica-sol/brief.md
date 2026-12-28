@@ -1,0 +1,1 @@
+Launch agentica in fifteen seconds. Show someone changing direction while the agent works. Use a staged conversation and authentic controls from the supplied source. Original sound and picture. Wide, tall and square, 60 fps.
