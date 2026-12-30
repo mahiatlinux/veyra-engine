@@ -1,4 +1,5 @@
 import { existsSync, readFileSync } from 'node:fs'
+import { typography } from './direction.ts'
 
 const studies: { lesson: string }[] = JSON.parse(readFileSync(new URL('../guide/edits.json', import.meta.url), 'utf8'))
 if (!studies.length || studies.some(s => typeof s.lesson !== 'string' || !s.lesson.trim())) throw new Error('Each study needs a lesson')
@@ -91,9 +92,9 @@ Import sweep from engine/motion/signals.ts. sweep(line.glyphs,[[0,{x:1400,ry:55}
 One movement might accelerate while another coasts. Delay children by distance from a contact, reverse the order, scatter the timing with a seeded hash or move as a single mass. Vary the pauses as well. A rest in one layer leaves room for work in another. An actor clock can change local speed. A world clock also affects physics and music pitch.`,
   },
   type: {
-    principle: 'Give each display phrase its own emphatic movement unless the brief or a recurring motif calls for restraint or repetition. Play with face, weight, width, tracking, baseline and scale.',
+    principle: `${typography} Give each display phrase its own emphatic movement unless the brief or a recurring motif calls for restraint or repetition.`,
     practice: `Import arrange from engine/letters.ts. For two words, arrange(line,[{x:-300,y:90,rz:6},{x:180,y:-90,scale:1.4,z:90}],envelope(.1,.6,1.2),.04) repositions each around its own centre in line coordinates. A signal blends from the original layout at 0 to the new one at 1. Shape the delay by word, line, position or distance with line.glyphs.stagger. An entire sentence can travel while a word slips behind the foreground. For motion within a moving line, const pull=line.track('x').inertia({at:0,time:.28,bounce:.36}) then line.glyphs.add({x:(t,e)=>e.u*pull(t)}). The tail yields as the line changes speed. Reorder the response by word, distance or reading direction.
-Contrast a large display face with precise app text. For a moving edit, rewrite can exchange just the changing phrase. For a spatial change, line.outlines supplies contours, line.cells can carry live artwork and followPath moves shaped text along a route. A stroke or its leading point can suggest a letter before it forms. A surrounding shape can grow with the actual visible advance, using line.caret(t). Check spacing at the actual size after each change of copy.`,
+For emphasis, widen the spacing as a word accelerates or let its weight increase on impact. For a moving edit, rewrite can exchange just the changing phrase. For a spatial change, line.outlines supplies contours, line.cells can carry live artwork and followPath moves shaped text along a route. A stroke or its leading point can suggest a letter before it forms. A surrounding shape can grow with the actual visible advance, using line.caret(t). Check spacing at the actual size after each change of copy.`,
   },
   click: {
     principle: 'Land the tip before the click, compress at contact and keep it attached through release. Show the product response while the camera still has it.',

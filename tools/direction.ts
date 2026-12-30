@@ -1,7 +1,9 @@
+export const typography = 'Mix typefaces freely. Avoid defaulting to italics for emphasis. Use them when requested or when the scene calls for them. Preserve the product’s own typography.'
+
 const presets: Record<string, { aim: string; direction: string; watch: string }> = {
   'launch-hype': {
     aim: 'Build speed across several connected actions. Keep the important detail sharp.',
-    direction: 'Open in flight. Imagine the space beyond the crop. Let the eye race through it, catch a result and leave by a different route. Put a detail in the way of the camera. What does passing it reveal? Give words a journey of their own. Change how the type is drawn, grouped and set in motion as the thought changes. A line can break its baseline, swing around the action and come back as a label several feet away. A clean word can stay sharp as everything else streaks by. Listen for a handoff. Which part catches up late, takes the strain or keeps going when the rest stops? Let changes of speed affect the material and nearby objects. A hard cut can pick up the same direction. Give each run a payoff. Try a sudden rest or a change of rhythm. Find something in the middle that takes the film somewhere the opening never went.',
+    direction: 'Open in flight. Imagine the space beyond the crop. Let the eye race through it, catch a result and leave by a different route. Put a detail in the way of the camera. What does passing it reveal? Give words a journey of their own. Vary the scale and choreography of the letters as the thought changes. A line can break its baseline, swing around the action and come back as a label several feet away. A clean word can stay sharp as everything else streaks by. Listen for a handoff. Which part catches up late, takes the strain or keeps going when the rest stops? Let changes of speed affect the material and nearby objects. A hard cut can pick up the same direction. Give each run a payoff. Try a sudden rest or a change of rhythm. Find something in the middle that takes the film somewhere the opening never went.',
     watch: 'Where does the rush turn into waiting or noise? What do we discover on the way in? Can the result start moving during a read? Keep pauses that add tension. Trace the path of one readable word. Does it change the picture after it arrives? Watch a turn with the highlights hidden. What tells you what the object weighs? If several joins feel alike, change what leads or cut straight through. Can you still name what the app did?',
   },
   showcase: {
@@ -50,6 +52,7 @@ export function selectPresets(names: string[]) {
   }
   const guidance = selected.length ? [
     'The user brief overrides every preset. The first preset leads. Blend any others into the same film. Invent the shots, palette, type and timing for this product. All motion tools are available.',
+    typography,
     ...selected.map(name => `${name} | ${presets[name].aim} ${presets[name].direction}`),
   ].join('\n') : ''
   return { names: selected, guidance, review: selected.map(name => presets[name].watch).join(' ') }
